@@ -1361,3 +1361,12 @@ report_date,class,price_low,price_high,avg_price,avg_price_prev,price_unit
 2026-11-23,Extra Large,163.0,167.0,165.0,156.0,Cents Per Dozen
 2026-11-23,Large,161.0,165.0,163.0,154.0,Cents Per Dozen
 2026-11-23,Medium,92.0,96.0,94.0,88.0,Cents Per Dozen
+2026-11-24,Extra Large,165.0,169.0,167.0,165.0,Cents Per Dozen
+2026-11-24,Large,163.0,167.0,165.0,163.0,Cents Per Dozen
+2026-11-24,Medium,92.0,96.0,94.0,94.0,Cents Per Dozen
+2026-11-25,Extra Large,165.0,169.0,167.0,167.0,Cents Per Dozen
+2026-11-25,Large,163.0,167.0,165.0,165.0,Cents Per Dozen
+2026-11-25,Medium,92.0,96.0,94.0,94.0,Cents Per Dozen
+2026-11-27,Extra Large,165.0,169.0,167.0,167.0,Cents Per Dozen
+2026-11-27,Large,163.0,167.0,165.0,165.0,Cents Per Dozen
+2026-11-27,Medium,92.0,96.0,94.0,94.0,Cents Per Dozen

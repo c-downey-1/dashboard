@@ -279961,3 +279961,392 @@ report_date,region,type,environment,condition,price_avg,price_min,price_max,stor
 2026-11-16,Southwest,Whole Bagged Fryer,USDA Organic,Fresh,4.59,4.59,4.59,14,Per lb
 2026-11-16,Southwest,Whole Bagged Roaster,Conventional,Fresh,2.29,2.29,2.29,74,Per lb
 2026-11-16,Southwest,"Whole Rotisserie Chicken, < 2 Lbs",Conventional,Prepared,8.63,7.99,8.99,140,Each
+2026-11-23,Alaska,Breast Tenders,Conventional,Fresh,3.99,3.99,3.99,38,Per lb
+2026-11-23,Alaska,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,4.99,4.99,4.99,11,Per lb
+2026-11-23,Alaska,"Breast, Boneless/Skinless",Conventional,Fresh,2.78,2.78,2.78,3,Per lb
+2026-11-23,Alaska,"Breast, Boneless/Skinless",Conventional,Fresh,2.69,2.69,2.69,14,Per lb
+2026-11-23,Alaska,"Breast, Boneless/Skinless, Marinated",Conventional,Fresh,3.28,3.28,3.28,3,Per lb
+2026-11-23,Alaska,Drumsticks,Conventional,Fresh,1.59,1.59,1.59,3,Per lb
+2026-11-23,Alaska,"Fried/Baked Chicken, Mixed",Conventional,Prepared,8.99,8.99,8.99,2,Each
+2026-11-23,Alaska,Whole Bagged Fryer,Antibiotic Free,Fresh,1.59,1.59,1.59,3,Per lb
+2026-11-23,Hawaii,Drumsticks,Conventional,Frozen,2.59,2.59,2.59,25,Per lb
+2026-11-23,Hawaii,"Party Wings, Flats and Drums, IQF",Conventional,Frozen,2.2,2.2,2.2,25,Per lb
+2026-11-23,Hawaii,Thighs,Conventional,Frozen,2.59,2.59,2.59,25,Per lb
+2026-11-23,Hawaii,Whole Bagged Fryer,Conventional,Frozen,3.29,3.29,3.29,7,Per lb
+2026-11-23,Hawaii,Whole Cornish Hen,Conventional,Frozen,5.06,5.06,5.06,7,Per lb
+2026-11-23,Midwest,Breast Tenders,Antibiotic Free,Fresh,5.11,4.69,5.99,1320,Per lb
+2026-11-23,Midwest,Breast Tenders,Conventional,Fresh,3.99,2.99,4.99,40,Per lb
+2026-11-23,Midwest,Breast Tenders,Conventional,Fresh,2.99,2.99,2.99,18,Per lb
+2026-11-23,Midwest,"Breast Tenders, IQF",Conventional,Frozen,4.4,4.4,4.4,311,Per lb
+2026-11-23,Midwest,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,5.87,3.99,7.1,474,Per lb
+2026-11-23,Midwest,"Breast, Boneless/Skinless",Conventional,Fresh,2.51,1.99,4.99,151,Per lb
+2026-11-23,Midwest,"Breast, Boneless/Skinless",Conventional,Fresh,2.19,1.99,3.99,1184,Per lb
+2026-11-23,Midwest,"Breast, Boneless/Skinless, IQF",Conventional,Frozen,3.17,1.99,4.4,655,Per lb
+2026-11-23,Midwest,"Breast, Boneless/Skinless, Marinated",Conventional,Fresh,4.0,4.0,4.0,22,Per lb
+2026-11-23,Midwest,"Breast, Boneless/Skinless, Thin-Sliced",Antibiotic Free,Fresh,5.69,4.49,5.99,141,Per lb
+2026-11-23,Midwest,Drumsticks,Antibiotic Free,Fresh,2.61,2.38,2.69,121,Per lb
+2026-11-23,Midwest,Drumsticks,Antibiotic Free,Fresh,1.04,0.99,1.99,21,Per lb
+2026-11-23,Midwest,Drumsticks,Conventional,Fresh,1.53,1.49,1.69,138,Per lb
+2026-11-23,Midwest,Drumsticks,Conventional,Fresh,1.35,1.29,1.99,303,Per lb
+2026-11-23,Midwest,Fried/Baked Breast Tenders,Conventional,Prepared,8.99,8.99,8.99,18,Per lb
+2026-11-23,Midwest,Fried/Baked Breast Tenders,Conventional,Prepared,12.0,12.0,12.0,28,Each
+2026-11-23,Midwest,"Fried/Baked Chicken, Dark",Conventional,Prepared,7.15,6.99,7.44,31,Each
+2026-11-23,Midwest,"Fried/Baked Chicken, Mixed",Conventional,Prepared,9.99,9.99,9.99,189,Each
+2026-11-23,Midwest,"Fried/Baked Chicken, Mixed",Conventional,Prepared,9.81,7.99,9.99,103,Each
+2026-11-23,Midwest,"Fried/Baked Wings, Bone-In",Conventional,Prepared,6.5,5.0,6.99,211,Per lb
+2026-11-23,Midwest,Gizzards,Conventional,Fresh,3.01,1.99,3.99,41,Per lb
+2026-11-23,Midwest,Ground Chicken,Antibiotic Free,Fresh,5.44,2.99,6.49,73,Per lb
+2026-11-23,Midwest,Hearts,Conventional,Fresh,3.99,3.99,3.99,21,Per lb
+2026-11-23,Midwest,Leg Quarters,Antibiotic Free,Fresh,1.49,1.49,1.49,16,Per lb
+2026-11-23,Midwest,Leg Quarters,Antibiotic Free,Fresh,1.49,1.49,1.49,17,Per lb
+2026-11-23,Midwest,Leg Quarters,Conventional,Fresh,1.99,1.99,1.99,20,Per lb
+2026-11-23,Midwest,"Leg Quarters, Marinated",Conventional,Fresh,2.99,2.99,2.99,21,Per lb
+2026-11-23,Midwest,Liver,Conventional,Fresh,3.01,1.99,3.99,41,Per lb
+2026-11-23,Midwest,"Party Wings, Flats and Drums",Antibiotic Free,Fresh,4.34,3.99,4.99,81,Per lb
+2026-11-23,Midwest,"Party Wings, Flats and Drums",Conventional,Fresh,3.07,1.69,3.99,70,Per lb
+2026-11-23,Midwest,"Party Wings, Flats and Drums",Conventional,Fresh,3.99,3.99,3.99,18,Per lb
+2026-11-23,Midwest,"Party Wings, Flats and Drums, IQF",Conventional,Frozen,3.03,1.36,3.66,750,Per lb
+2026-11-23,Midwest,Rotisserie Leg Quarter,Conventional,Prepared,0.99,0.99,0.99,21,Each
+2026-11-23,Midwest,Self-Service Deli Chicken Tub/Pouch,Conventional,Prepared,5.99,5.99,5.99,22,Per lb
+2026-11-23,Midwest,Self-Service Deli Chicken Tub/Pouch,Conventional,Prepared,7.54,7.09,7.98,514,Per lb
+2026-11-23,Midwest,Service Deli - Cat 1,Conventional,Prepared,9.77,8.99,10.99,729,Per lb
+2026-11-23,Midwest,Service Deli - Cat 2,Conventional,Prepared,6.99,6.99,6.99,20,Per lb
+2026-11-23,Midwest,"Split Breast, Bone-In",Antibiotic Free,Fresh,2.49,2.49,2.49,95,Per lb
+2026-11-23,Midwest,"Split Breast, Bone-In",Conventional,Fresh,2.99,2.99,2.99,20,Per lb
+2026-11-23,Midwest,Thighs,Antibiotic Free,Fresh,2.11,1.88,2.69,378,Per lb
+2026-11-23,Midwest,Thighs,Antibiotic Free,Fresh,1.99,1.99,1.99,1,Per lb
+2026-11-23,Midwest,Thighs,Conventional,Fresh,1.49,1.49,1.49,107,Per lb
+2026-11-23,Midwest,Thighs,Conventional,Fresh,2.47,1.99,2.99,42,Per lb
+2026-11-23,Midwest,"Thighs, Boneless/Skinless",Antibiotic Free,Fresh,3.41,2.99,3.99,38,Per lb
+2026-11-23,Midwest,"Thighs, Boneless/Skinless",Conventional,Fresh,3.48,2.99,3.99,41,Per lb
+2026-11-23,Midwest,V-Cut Wings,Conventional,Fresh,2.99,2.99,2.99,20,Per lb
+2026-11-23,Midwest,V-Cut Wings,Conventional,Fresh,2.99,2.99,2.99,21,Per lb
+2026-11-23,Midwest,Whole Bagged Fryer,Antibiotic Free,Fresh,1.72,1.49,1.99,197,Per lb
+2026-11-23,Midwest,Whole Bagged Fryer,Conventional,Fresh,1.39,0.99,1.99,428,Per lb
+2026-11-23,Midwest,Whole Bagged Roaster,Conventional,Fresh,1.79,1.79,1.79,22,Per lb
+2026-11-23,Midwest,Whole Baking Hen,Conventional,Fresh,0.99,0.99,0.99,22,Per lb
+2026-11-23,Midwest,Whole Cornish Hen,Antibiotic Free,Frozen,3.0,3.0,3.0,20,Per lb
+2026-11-23,Midwest,Whole Cornish Hen,Conventional,Fresh,4.58,4.36,4.79,43,Per lb
+2026-11-23,Midwest,"Whole Rotisserie Chicken, < 2 Lbs",Conventional,Prepared,8.43,7.99,8.99,25,Each
+2026-11-23,NATIONAL,Breast Tenders,Antibiotic Free,Fresh,4.86,2.99,7.99,4352,Per lb
+2026-11-23,NATIONAL,Breast Tenders,Conventional,Fresh,3.42,1.88,4.99,767,Per lb
+2026-11-23,NATIONAL,Breast Tenders,Conventional,Fresh,2.63,1.97,3.99,496,Per lb
+2026-11-23,NATIONAL,Breast Tenders,USDA Organic,Fresh,9.99,9.99,9.99,360,Per lb
+2026-11-23,NATIONAL,"Breast Tenders, IQF",Conventional,Frozen,4.23,1.66,4.4,734,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless","ABF, Free Range",Fresh,6.99,6.99,6.99,36,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless","ABF, Free Range",Fresh,5.99,5.99,5.99,11,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,5.67,2.99,7.99,1164,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,4.29,2.99,5.99,883,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless",Conventional,Fresh,2.22,0.98,4.99,825,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless",Conventional,Fresh,2.38,1.49,3.99,6270,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless",Kosher,Fresh,10.99,10.99,10.99,166,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless",USDA Organic,Fresh,8.99,8.99,8.99,17,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless","USDA Organic, Free Range",Fresh,6.99,6.99,6.99,41,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless, IQF",Conventional,Frozen,3.19,1.99,4.4,1409,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless, Marinated",Antibiotic Free,Fresh,5.33,5.33,5.33,77,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless, Marinated",Conventional,Fresh,4.49,3.28,5.2,57,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless, Thin-Sliced",Antibiotic Free,Fresh,4.91,2.99,6.99,1281,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,4.04,2.99,5.99,916,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,3.15,2.5,4.99,344,Per lb
+2026-11-23,NATIONAL,"Breast, Boneless/Skinless, Thin-Sliced",USDA Organic,Fresh,9.22,8.99,13.99,377,Per lb
+2026-11-23,NATIONAL,Drumsticks,Antibiotic Free,Fresh,2.7,1.49,3.69,550,Per lb
+2026-11-23,NATIONAL,Drumsticks,Antibiotic Free,Fresh,1.76,0.99,1.99,652,Per lb
+2026-11-23,NATIONAL,Drumsticks,Conventional,Fresh,0.99,0.99,0.99,29,Per lb
+2026-11-23,NATIONAL,Drumsticks,Conventional,Fresh,1.4,0.49,1.79,965,Per lb
+2026-11-23,NATIONAL,Drumsticks,Conventional,Frozen,1.29,1.29,1.29,45,Per lb
+2026-11-23,NATIONAL,Fried/Baked Breast Tenders,Conventional,Prepared,8.27,6.99,8.99,883,Per lb
+2026-11-23,NATIONAL,Fried/Baked Breast Tenders,Conventional,Prepared,12.0,12.0,12.0,34,Each
+2026-11-23,NATIONAL,"Fried/Baked Chicken, Dark",Conventional,Prepared,7.51,6.99,7.99,750,Each
+2026-11-23,NATIONAL,"Fried/Baked Chicken, Mixed",Conventional,Prepared,9.99,9.99,9.99,189,Each
+2026-11-23,NATIONAL,"Fried/Baked Chicken, Mixed",Conventional,Prepared,8.24,5.99,11.99,1816,Each
+2026-11-23,NATIONAL,"Fried/Baked Chicken, Mixed",Conventional,Prepared,1.06,0.99,1.12,24,Each
+2026-11-23,NATIONAL,"Fried/Baked Wings, Bone-In",Conventional,Prepared,5.68,3.49,7.99,579,Per lb
+2026-11-23,NATIONAL,"Fried/Baked Wings, Bone-In",Conventional,Prepared,1.2,1.2,1.2,147,Each
+2026-11-23,NATIONAL,Gizzards,Antibiotic Free,Fresh,1.49,1.49,1.49,91,Per lb
+2026-11-23,NATIONAL,Gizzards,Conventional,Fresh,2.36,1.69,3.99,89,Per lb
+2026-11-23,NATIONAL,Grilled Chicken Strips,Antibiotic Free,Prepared,6.49,6.49,6.49,365,Per lb
+2026-11-23,NATIONAL,Grilled Chicken Strips,Antibiotic Free,Prepared,7.05,5.98,11.0,294,Per lb
+2026-11-23,NATIONAL,Ground Chicken,Antibiotic Free,Fresh,5.78,2.99,7.99,796,Per lb
+2026-11-23,NATIONAL,Ground Chicken,"USDA Organic, Free Range",Fresh,6.99,6.99,6.99,17,Per lb
+2026-11-23,NATIONAL,Half Chicken,Antibiotic Free,Fresh,1.99,1.99,1.99,41,Per lb
+2026-11-23,NATIONAL,Hearts,Conventional,Fresh,2.66,1.69,3.99,50,Per lb
+2026-11-23,NATIONAL,"Leg Meat, Boneless/Skinless",Conventional,Fresh,3.29,3.29,3.29,64,Per lb
+2026-11-23,NATIONAL,"Leg Meat, Boneless/Skinless",Conventional,Fresh,2.49,2.48,2.49,110,Per lb
+2026-11-23,NATIONAL,"Leg Meat, Boneless/Skinless, Marinated",Conventional,Fresh,3.29,3.29,3.29,64,Per lb
+2026-11-23,NATIONAL,Leg Quarters,Antibiotic Free,Fresh,1.49,1.49,1.49,16,Per lb
+2026-11-23,NATIONAL,Leg Quarters,Antibiotic Free,Fresh,1.23,1.19,1.49,146,Per lb
+2026-11-23,NATIONAL,Leg Quarters,Conventional,Fresh,0.7,0.59,0.99,130,Per lb
+2026-11-23,NATIONAL,Leg Quarters,Conventional,Fresh,1.41,0.79,1.99,39,Per lb
+2026-11-23,NATIONAL,Leg Quarters,Conventional,Fresh,1.17,0.69,1.69,186,Per lb
+2026-11-23,NATIONAL,Leg Quarters,Kosher,Fresh,3.99,3.99,3.99,17,Per lb
+2026-11-23,NATIONAL,"Leg Quarters, Marinated",Conventional,Fresh,2.0,1.29,2.99,50,Per lb
+2026-11-23,NATIONAL,Legs,Antibiotic Free,Fresh,2.49,2.49,2.49,52,Per lb
+2026-11-23,NATIONAL,Legs,Antibiotic Free,Fresh,1.29,1.29,1.29,19,Per lb
+2026-11-23,NATIONAL,Legs,Conventional,Fresh,1.49,1.49,1.49,30,Per lb
+2026-11-23,NATIONAL,Liver,Conventional,Fresh,3.01,1.99,3.99,41,Per lb
+2026-11-23,NATIONAL,"Party Wings, Flats and Drums",Antibiotic Free,Fresh,3.15,2.79,4.99,888,Per lb
+2026-11-23,NATIONAL,"Party Wings, Flats and Drums",Conventional,Fresh,2.79,1.69,3.99,126,Per lb
+2026-11-23,NATIONAL,"Party Wings, Flats and Drums",Conventional,Fresh,2.63,1.49,3.99,484,Per lb
+2026-11-23,NATIONAL,"Party Wings, Flats and Drums",USDA Organic,Fresh,4.99,4.99,4.99,17,Per lb
+2026-11-23,NATIONAL,"Party Wings, Flats and Drums, IQF",Conventional,Frozen,2.87,1.36,3.66,1686,Per lb
+2026-11-23,NATIONAL,Rotisserie Leg Quarter,Conventional,Prepared,0.99,0.99,0.99,21,Each
+2026-11-23,NATIONAL,Self-Service Deli Chicken Tub/Pouch,Conventional,Prepared,5.91,4.99,6.57,113,Per lb
+2026-11-23,NATIONAL,Self-Service Deli Chicken Tub/Pouch,Conventional,Prepared,7.39,5.32,7.98,646,Per lb
+2026-11-23,NATIONAL,Service Deli - Cat 1,Conventional,Prepared,10.18,8.99,11.99,1694,Per lb
+2026-11-23,NATIONAL,Service Deli - Cat 2,Conventional,Prepared,7.94,6.99,7.99,439,Per lb
+2026-11-23,NATIONAL,"Split Breast, Bone-In",Antibiotic Free,Fresh,2.34,1.99,2.49,169,Per lb
+2026-11-23,NATIONAL,"Split Breast, Bone-In",Conventional,Fresh,2.99,2.99,2.99,20,Per lb
+2026-11-23,NATIONAL,"Split Breast, Bone-In",Conventional,Fresh,2.12,1.99,2.39,104,Per lb
+2026-11-23,NATIONAL,Thighs,Antibiotic Free,Fresh,2.57,1.88,3.99,825,Per lb
+2026-11-23,NATIONAL,Thighs,Antibiotic Free,Fresh,1.94,1.79,1.99,559,Per lb
+2026-11-23,NATIONAL,Thighs,Conventional,Fresh,1.46,1.29,1.79,815,Per lb
+2026-11-23,NATIONAL,Thighs,Conventional,Fresh,1.26,0.99,2.99,516,Per lb
+2026-11-23,NATIONAL,Thighs,USDA Organic,Fresh,5.49,5.49,5.49,17,Per lb
+2026-11-23,NATIONAL,"Thighs, Boneless/Skinless",Antibiotic Free,Fresh,3.45,2.99,3.99,847,Per lb
+2026-11-23,NATIONAL,"Thighs, Boneless/Skinless",Conventional,Frozen,3.19,3.19,3.19,18,Per lb
+2026-11-23,NATIONAL,"Thighs, Boneless/Skinless",Conventional,Fresh,2.76,1.58,3.99,335,Per lb
+2026-11-23,NATIONAL,V-Cut Wings,Antibiotic Free,Fresh,1.79,1.79,1.79,37,Per lb
+2026-11-23,NATIONAL,V-Cut Wings,Antibiotic Free,Fresh,2.99,2.99,2.99,11,Per lb
+2026-11-23,NATIONAL,V-Cut Wings,Conventional,Fresh,3.34,2.99,4.0,491,Per lb
+2026-11-23,NATIONAL,V-Cut Wings,Conventional,Fresh,2.52,1.99,2.99,238,Per lb
+2026-11-23,NATIONAL,"V-Cut Wings, IQF",Conventional,Frozen,1.99,1.99,1.99,12,Per lb
+2026-11-23,NATIONAL,Whole Bagged Fryer,"ABF, Free Range",Fresh,1.49,1.49,1.49,11,Per lb
+2026-11-23,NATIONAL,Whole Bagged Fryer,"ABF, Pasture Raised",Fresh,3.99,3.99,3.99,484,Per lb
+2026-11-23,NATIONAL,Whole Bagged Fryer,Antibiotic Free,Fresh,2.01,1.49,2.49,1574,Per lb
+2026-11-23,NATIONAL,Whole Bagged Fryer,Conventional,Frozen,1.12,0.88,3.29,156,Per lb
+2026-11-23,NATIONAL,Whole Bagged Fryer,Kosher,Fresh,2.99,2.99,2.99,166,Per lb
+2026-11-23,NATIONAL,Whole Bagged Fryer,USDA Organic,Fresh,4.81,4.59,4.99,34,Per lb
+2026-11-23,NATIONAL,Whole Bagged Roaster,Conventional,Fresh,1.96,1.79,1.99,149,Per lb
+2026-11-23,NATIONAL,Whole Baking Hen,Conventional,Frozen,1.38,1.29,1.48,68,Per lb
+2026-11-23,NATIONAL,Whole Cornish Hen,Antibiotic Free,Frozen,3.57,3.0,3.63,214,Per lb
+2026-11-23,NATIONAL,Whole Cornish Hen,Conventional,Fresh,3.78,2.4,4.8,178,Per lb
+2026-11-23,NATIONAL,Whole Cut-Up Fryer,Antibiotic Free,Fresh,1.99,1.99,1.99,41,Per lb
+2026-11-23,NATIONAL,Whole Cut-Up Fryer,Conventional,Fresh,2.39,2.39,2.39,127,Per lb
+2026-11-23,NATIONAL,"Whole Rotisserie Chicken, 2.1-3.0 Lbs",Conventional,Prepared,8.99,8.99,8.99,59,Each
+2026-11-23,NATIONAL,"Whole Rotisserie Chicken, < 2 Lbs",Antibiotic Free,Prepared,7.99,7.99,7.99,360,Each
+2026-11-23,NATIONAL,"Whole Rotisserie Chicken, < 2 Lbs",Conventional,Prepared,7.98,5.0,9.99,2605,Each
+2026-11-23,Northeast,Breast Tenders,Antibiotic Free,Fresh,4.45,2.99,5.99,1494,Per lb
+2026-11-23,Northeast,Breast Tenders,Conventional,Fresh,3.06,1.99,3.99,474,Per lb
+2026-11-23,Northeast,Breast Tenders,USDA Organic,Fresh,9.99,9.99,9.99,360,Per lb
+2026-11-23,Northeast,"Breast Tenders, IQF",Conventional,Frozen,3.8,1.66,4.4,169,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless","ABF, Free Range",Fresh,6.99,6.99,6.99,19,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,5.58,2.99,7.99,289,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,3.17,2.99,3.99,437,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless",Conventional,Fresh,2.38,1.99,2.49,164,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless",Conventional,Fresh,2.16,1.49,2.99,1754,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless",Kosher,Fresh,10.99,10.99,10.99,108,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless, IQF",Conventional,Frozen,3.2,1.99,4.4,264,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless, Marinated",Antibiotic Free,Fresh,5.33,5.33,5.33,77,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless, Marinated",Conventional,Fresh,5.2,5.2,5.2,20,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless, Thin-Sliced",Antibiotic Free,Fresh,4.57,2.99,5.99,953,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,4.05,2.99,5.99,615,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,4.31,2.99,4.99,74,Per lb
+2026-11-23,Northeast,"Breast, Boneless/Skinless, Thin-Sliced",USDA Organic,Fresh,9.22,8.99,13.99,377,Per lb
+2026-11-23,Northeast,Drumsticks,Antibiotic Free,Fresh,2.71,1.49,3.69,338,Per lb
+2026-11-23,Northeast,Drumsticks,Antibiotic Free,Fresh,1.78,1.29,1.99,614,Per lb
+2026-11-23,Northeast,Drumsticks,Conventional,Fresh,0.99,0.99,0.99,365,Per lb
+2026-11-23,Northeast,Fried/Baked Breast Tenders,Conventional,Prepared,8.54,6.99,8.99,491,Per lb
+2026-11-23,Northeast,"Fried/Baked Chicken, Dark",Conventional,Prepared,7.61,6.99,7.99,506,Each
+2026-11-23,Northeast,"Fried/Baked Chicken, Mixed",Conventional,Prepared,7.32,5.99,9.99,276,Each
+2026-11-23,Northeast,"Fried/Baked Chicken, Mixed",Conventional,Prepared,1.06,0.99,1.12,22,Each
+2026-11-23,Northeast,"Fried/Baked Wings, Bone-In",Conventional,Prepared,5.13,3.49,7.99,185,Per lb
+2026-11-23,Northeast,"Fried/Baked Wings, Bone-In",Conventional,Prepared,1.2,1.2,1.2,147,Each
+2026-11-23,Northeast,Gizzards,Antibiotic Free,Fresh,1.49,1.49,1.49,91,Per lb
+2026-11-23,Northeast,Gizzards,Conventional,Fresh,1.99,1.99,1.99,19,Per lb
+2026-11-23,Northeast,Grilled Chicken Strips,Antibiotic Free,Prepared,6.49,6.49,6.49,365,Per lb
+2026-11-23,Northeast,Grilled Chicken Strips,Antibiotic Free,Prepared,7.15,5.98,11.0,236,Per lb
+2026-11-23,Northeast,Ground Chicken,Antibiotic Free,Fresh,6.96,3.99,7.99,426,Per lb
+2026-11-23,Northeast,Half Chicken,Antibiotic Free,Fresh,1.99,1.99,1.99,41,Per lb
+2026-11-23,Northeast,Leg Quarters,Antibiotic Free,Fresh,1.19,1.19,1.19,127,Per lb
+2026-11-23,Northeast,Leg Quarters,Conventional,Fresh,0.79,0.79,0.79,19,Per lb
+2026-11-23,Northeast,Leg Quarters,Kosher,Fresh,3.99,3.99,3.99,17,Per lb
+2026-11-23,Northeast,Legs,Antibiotic Free,Fresh,2.49,2.49,2.49,49,Per lb
+2026-11-23,Northeast,Legs,Antibiotic Free,Fresh,1.29,1.29,1.29,19,Per lb
+2026-11-23,Northeast,"Party Wings, Flats and Drums",Antibiotic Free,Fresh,2.96,2.79,4.99,747,Per lb
+2026-11-23,Northeast,"Party Wings, Flats and Drums",Conventional,Fresh,1.83,1.49,1.99,161,Per lb
+2026-11-23,Northeast,"Party Wings, Flats and Drums, IQF",Conventional,Frozen,2.45,1.99,3.66,594,Per lb
+2026-11-23,Northeast,Service Deli - Cat 1,Conventional,Prepared,10.5,8.99,11.99,895,Per lb
+2026-11-23,Northeast,Service Deli - Cat 2,Conventional,Prepared,7.99,7.99,7.99,360,Per lb
+2026-11-23,Northeast,"Split Breast, Bone-In",Antibiotic Free,Fresh,1.99,1.99,1.99,37,Per lb
+2026-11-23,Northeast,Thighs,Antibiotic Free,Fresh,3.23,1.99,3.99,290,Per lb
+2026-11-23,Northeast,Thighs,Antibiotic Free,Fresh,1.94,1.79,1.99,541,Per lb
+2026-11-23,Northeast,Thighs,Conventional,Fresh,1.56,1.49,1.69,67,Per lb
+2026-11-23,Northeast,Thighs,Conventional,Fresh,0.99,0.99,0.99,365,Per lb
+2026-11-23,Northeast,"Thighs, Boneless/Skinless",Antibiotic Free,Fresh,3.49,2.99,3.99,714,Per lb
+2026-11-23,Northeast,"Thighs, Boneless/Skinless",Conventional,Fresh,3.29,2.99,4.99,489,Per lb
+2026-11-23,Northeast,"Thighs, Boneless/Skinless",Conventional,Fresh,2.99,2.99,2.99,131,Per lb
+2026-11-23,Northeast,V-Cut Wings,Antibiotic Free,Fresh,1.79,1.79,1.79,37,Per lb
+2026-11-23,Northeast,V-Cut Wings,Conventional,Fresh,2.99,2.99,2.99,19,Per lb
+2026-11-23,Northeast,"V-Cut Wings, IQF",Conventional,Frozen,1.99,1.99,1.99,11,Per lb
+2026-11-23,Northeast,Whole Bagged Fryer,"ABF, Pasture Raised",Fresh,3.99,3.99,3.99,23,Per lb
+2026-11-23,Northeast,Whole Bagged Fryer,Antibiotic Free,Fresh,2.31,1.49,2.49,594,Per lb
+2026-11-23,Northeast,Whole Bagged Fryer,Conventional,Fresh,1.29,0.99,1.99,741,Per lb
+2026-11-23,Northeast,Whole Bagged Fryer,Kosher,Fresh,2.99,2.99,2.99,108,Per lb
+2026-11-23,Northeast,Whole Bagged Fryer,USDA Organic,Fresh,4.99,4.99,4.99,19,Per lb
+2026-11-23,Northeast,Whole Bagged Roaster,Conventional,Fresh,1.99,1.99,1.99,127,Per lb
+2026-11-23,Northeast,Whole Cornish Hen,Conventional,Fresh,3.19,3.19,3.19,11,Per lb
+2026-11-23,Northeast,Whole Cut-Up Fryer,Antibiotic Free,Fresh,1.99,1.99,1.99,41,Per lb
+2026-11-23,Northeast,Whole Cut-Up Fryer,Conventional,Fresh,2.39,2.39,2.39,127,Per lb
+2026-11-23,Northeast,"Whole Rotisserie Chicken, < 2 Lbs",Antibiotic Free,Prepared,7.99,7.99,7.99,360,Each
+2026-11-23,Northeast,"Whole Rotisserie Chicken, < 2 Lbs",Conventional,Prepared,7.92,5.99,9.99,999,Each
+2026-11-23,Northwest,Breast Tenders,Antibiotic Free,Fresh,6.73,4.49,7.99,53,Per lb
+2026-11-23,Northwest,"Breast, Boneless/Skinless","ABF, Free Range",Fresh,5.99,5.99,5.99,11,Per lb
+2026-11-23,Northwest,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,4.73,3.49,4.99,139,Per lb
+2026-11-23,Northwest,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,4.99,4.99,4.99,25,Per lb
+2026-11-23,Northwest,"Breast, Boneless/Skinless",Conventional,Fresh,2.24,1.99,2.69,35,Per lb
+2026-11-23,Northwest,"Breast, Boneless/Skinless","USDA Organic, Free Range",Fresh,6.99,6.99,6.99,41,Per lb
+2026-11-23,Northwest,Drumsticks,Antibiotic Free,Fresh,1.89,1.89,1.89,41,Per lb
+2026-11-23,Northwest,Drumsticks,Conventional,Fresh,1.49,1.49,1.49,2,Per lb
+2026-11-23,Northwest,Drumsticks,Conventional,Fresh,1.64,1.59,1.79,134,Per lb
+2026-11-23,Northwest,Fried/Baked Breast Tenders,Conventional,Prepared,6.99,6.99,6.99,11,Per lb
+2026-11-23,Northwest,"Fried/Baked Chicken, Mixed",Conventional,Prepared,8.99,8.99,8.99,25,Each
+2026-11-23,Northwest,Thighs,Antibiotic Free,Fresh,2.49,2.49,2.49,76,Per lb
+2026-11-23,Northwest,Thighs,Conventional,Fresh,1.49,1.49,1.49,2,Per lb
+2026-11-23,Northwest,Thighs,Conventional,Fresh,1.78,1.77,1.79,34,Per lb
+2026-11-23,Northwest,"Thighs, Boneless/Skinless",Conventional,Fresh,3.49,3.49,3.49,22,Per lb
+2026-11-23,Northwest,V-Cut Wings,Antibiotic Free,Fresh,2.99,2.99,2.99,11,Per lb
+2026-11-23,Northwest,Whole Bagged Fryer,"ABF, Free Range",Fresh,1.49,1.49,1.49,11,Per lb
+2026-11-23,Northwest,Whole Bagged Fryer,"ABF, Pasture Raised",Fresh,3.99,3.99,3.99,4,Per lb
+2026-11-23,Northwest,Whole Bagged Fryer,Antibiotic Free,Fresh,1.63,1.59,1.99,111,Per lb
+2026-11-23,Northwest,Whole Bagged Fryer,Conventional,Fresh,1.56,1.49,1.99,89,Per lb
+2026-11-23,Northwest,Whole Bagged Fryer,USDA Organic,Fresh,4.59,4.59,4.59,1,Per lb
+2026-11-23,Northwest,"Whole Rotisserie Chicken, < 2 Lbs",Conventional,Prepared,9.99,9.99,9.99,58,Each
+2026-11-23,Southcentral,Breast Tenders,Antibiotic Free,Fresh,4.91,4.69,7.99,392,Per lb
+2026-11-23,Southcentral,Breast Tenders,Conventional,Fresh,1.88,1.88,1.88,25,Per lb
+2026-11-23,Southcentral,Breast Tenders,Conventional,Fresh,1.97,1.97,1.97,52,Per lb
+2026-11-23,Southcentral,"Breast Tenders, IQF",Conventional,Frozen,4.12,3.19,4.4,79,Per lb
+2026-11-23,Southcentral,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,5.44,3.99,7.1,96,Per lb
+2026-11-23,Southcentral,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,5.2,3.99,5.99,104,Per lb
+2026-11-23,Southcentral,"Breast, Boneless/Skinless",Conventional,Fresh,1.91,0.98,2.49,361,Per lb
+2026-11-23,Southcentral,"Breast, Boneless/Skinless",Conventional,Fresh,2.4,1.97,3.48,669,Per lb
+2026-11-23,Southcentral,"Breast, Boneless/Skinless, IQF",Conventional,Frozen,3.19,1.99,4.4,140,Per lb
+2026-11-23,Southcentral,"Breast, Boneless/Skinless, Thin-Sliced",Antibiotic Free,Fresh,4.49,4.49,4.49,6,Per lb
+2026-11-23,Southcentral,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,3.04,2.99,3.49,32,Per lb
+2026-11-23,Southcentral,Drumsticks,Conventional,Fresh,0.99,0.99,0.99,29,Per lb
+2026-11-23,Southcentral,Drumsticks,Conventional,Fresh,1.32,0.49,1.49,388,Per lb
+2026-11-23,Southcentral,Drumsticks,Conventional,Fresh,1.35,0.97,1.79,117,Per lb
+2026-11-23,Southcentral,Fried/Baked Breast Tenders,Conventional,Prepared,7.0,6.99,7.97,172,Per lb
+2026-11-23,Southcentral,Fried/Baked Breast Tenders,Conventional,Prepared,12.0,12.0,12.0,6,Each
+2026-11-23,Southcentral,"Fried/Baked Chicken, Dark",Conventional,Prepared,7.32,6.99,7.99,92,Each
+2026-11-23,Southcentral,"Fried/Baked Chicken, Mixed",Conventional,Prepared,9.81,5.99,11.99,163,Each
+2026-11-23,Southcentral,"Fried/Baked Wings, Bone-In",Conventional,Prepared,5.34,4.49,6.99,44,Per lb
+2026-11-23,Southcentral,Gizzards,Conventional,Fresh,1.69,1.69,1.69,29,Per lb
+2026-11-23,Southcentral,Ground Chicken,Antibiotic Free,Fresh,2.99,2.99,2.99,18,Per lb
+2026-11-23,Southcentral,Hearts,Conventional,Fresh,1.69,1.69,1.69,29,Per lb
+2026-11-23,Southcentral,Leg Quarters,Antibiotic Free,Fresh,1.49,1.49,1.49,2,Per lb
+2026-11-23,Southcentral,Leg Quarters,Conventional,Fresh,0.69,0.59,0.99,117,Per lb
+2026-11-23,Southcentral,Leg Quarters,Conventional,Fresh,1.69,1.69,1.69,2,Per lb
+2026-11-23,Southcentral,"Leg Quarters, Marinated",Conventional,Fresh,1.29,1.29,1.29,29,Per lb
+2026-11-23,Southcentral,Legs,Conventional,Fresh,1.49,1.49,1.49,30,Per lb
+2026-11-23,Southcentral,Liver,Conventional,Frozen,1.49,1.49,1.49,62,Per lb
+2026-11-23,Southcentral,"Party Wings, Flats and Drums",Antibiotic Free,Fresh,3.99,3.99,3.99,25,Per lb
+2026-11-23,Southcentral,"Party Wings, Flats and Drums",Conventional,Fresh,2.45,1.69,3.2,56,Per lb
+2026-11-23,Southcentral,"Party Wings, Flats and Drums",Conventional,Fresh,2.44,1.77,3.49,63,Per lb
+2026-11-23,Southcentral,"Party Wings, Flats and Drums, IQF",Conventional,Frozen,3.32,2.8,3.66,114,Per lb
+2026-11-23,Southcentral,Self-Service Deli Chicken Tub/Pouch,Conventional,Prepared,5.89,4.99,6.57,91,Per lb
+2026-11-23,Southcentral,Self-Service Deli Chicken Tub/Pouch,Conventional,Prepared,6.82,5.32,7.98,132,Per lb
+2026-11-23,Southcentral,Service Deli - Cat 1,Conventional,Prepared,10.29,8.99,10.99,70,Per lb
+2026-11-23,Southcentral,"Split Breast, Bone-In",Conventional,Fresh,2.36,1.99,2.39,38,Per lb
+2026-11-23,Southcentral,Thighs,Antibiotic Free,Fresh,1.88,1.88,1.88,41,Per lb
+2026-11-23,Southcentral,Thighs,Conventional,Fresh,1.37,1.29,1.49,363,Per lb
+2026-11-23,Southcentral,Thighs,Conventional,Fresh,1.56,1.48,1.79,39,Per lb
+2026-11-23,Southcentral,"Thighs, Boneless/Skinless",Antibiotic Free,Fresh,2.99,2.99,2.99,18,Per lb
+2026-11-23,Southcentral,"Thighs, Boneless/Skinless",Conventional,Fresh,2.62,2.49,3.48,217,Per lb
+2026-11-23,Southcentral,"Thighs, Boneless/Skinless",Conventional,Fresh,2.22,1.58,2.99,77,Per lb
+2026-11-23,Southcentral,V-Cut Wings,Conventional,Fresh,1.99,1.99,1.99,29,Per lb
+2026-11-23,Southcentral,Whole Bagged Fryer,"ABF, Pasture Raised",Fresh,3.99,3.99,3.99,126,Per lb
+2026-11-23,Southcentral,Whole Bagged Fryer,Antibiotic Free,Fresh,2.32,1.49,2.48,180,Per lb
+2026-11-23,Southcentral,Whole Bagged Fryer,Conventional,Fresh,1.21,0.97,1.99,203,Per lb
+2026-11-23,Southcentral,Whole Baking Hen,Conventional,Fresh,1.49,0.99,1.79,110,Per lb
+2026-11-23,Southcentral,Whole Cornish Hen,Antibiotic Free,Frozen,3.63,3.63,3.63,12,Per lb
+2026-11-23,Southcentral,Whole Cornish Hen,Conventional,Frozen,4.18,3.63,4.8,116,Per lb
+2026-11-23,Southcentral,"Whole Rotisserie Chicken, 2.1-3.0 Lbs",Conventional,Prepared,8.99,8.99,8.99,59,Each
+2026-11-23,Southcentral,"Whole Rotisserie Chicken, < 2 Lbs",Conventional,Prepared,7.99,7.99,7.99,46,Each
+2026-11-23,Southeast,Breast Tenders,Antibiotic Free,Fresh,4.68,4.49,5.99,811,Per lb
+2026-11-23,Southeast,Breast Tenders,Conventional,Fresh,4.99,4.99,4.99,59,Per lb
+2026-11-23,Southeast,Breast Tenders,Conventional,Fresh,2.63,1.99,2.99,219,Per lb
+2026-11-23,Southeast,"Breast Tenders, IQF",Conventional,Frozen,4.4,4.4,4.4,175,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,3.99,3.99,3.99,37,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,3.99,3.99,3.99,29,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless",Conventional,Fresh,1.7,1.68,1.99,41,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless",Conventional,Fresh,2.67,1.97,2.99,2384,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless",Kosher,Fresh,10.99,10.99,10.99,58,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless, IQF",Conventional,Frozen,3.2,1.99,4.4,350,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless, Thin-Sliced",Antibiotic Free,Fresh,4.47,2.99,5.99,63,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,4.99,4.99,4.99,3,Per lb
+2026-11-23,Southeast,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,4.99,4.99,4.99,3,Per lb
+2026-11-23,Southeast,Drumsticks,Antibiotic Free,Fresh,3.56,1.49,3.69,50,Per lb
+2026-11-23,Southeast,Drumsticks,Antibiotic Free,Fresh,1.99,1.99,1.99,17,Per lb
+2026-11-23,Southeast,Drumsticks,Conventional,Fresh,1.37,0.99,1.49,135,Per lb
+2026-11-23,Southeast,Drumsticks,Conventional,Fresh,1.9,0.69,1.99,1529,Per lb
+2026-11-23,Southeast,Fried/Baked Breast Tenders,Conventional,Prepared,8.99,8.99,8.99,140,Per lb
+2026-11-23,Southeast,"Fried/Baked Chicken, Dark",Conventional,Prepared,6.99,6.99,7.0,32,Each
+2026-11-23,Southeast,"Fried/Baked Chicken, Mixed",Conventional,Prepared,8.01,5.99,9.99,1149,Each
+2026-11-23,Southeast,"Fried/Baked Chicken, Mixed",Conventional,Prepared,1.06,0.99,1.12,2,Each
+2026-11-23,Southeast,Gizzards,Conventional,Frozen,1.49,1.49,1.49,14,Per lb
+2026-11-23,Southeast,Grilled Chicken Strips,Antibiotic Free,Prepared,6.66,6.66,6.66,58,Per lb
+2026-11-23,Southeast,Ground Chicken,Antibiotic Free,Fresh,4.26,2.99,4.5,279,Per lb
+2026-11-23,Southeast,Leg Quarters,Conventional,Fresh,1.29,1.29,1.29,59,Per lb
+2026-11-23,Southeast,Legs,Antibiotic Free,Fresh,2.49,2.49,2.49,3,Per lb
+2026-11-23,Southeast,Liver,Conventional,Frozen,1.49,1.49,1.49,14,Per lb
+2026-11-23,Southeast,"Party Wings, Flats and Drums",Antibiotic Free,Fresh,3.9,2.99,3.99,35,Per lb
+2026-11-23,Southeast,"Party Wings, Flats and Drums",Conventional,Fresh,3.12,1.77,3.49,242,Per lb
+2026-11-23,Southeast,"Party Wings, Flats and Drums, IQF",Conventional,Frozen,3.34,1.36,3.66,203,Per lb
+2026-11-23,Southeast,Service Deli - Cat 2,Conventional,Prepared,7.99,7.99,7.99,59,Per lb
+2026-11-23,Southeast,"Split Breast, Bone-In",Antibiotic Free,Fresh,2.29,2.29,2.29,37,Per lb
+2026-11-23,Southeast,Thighs,Antibiotic Free,Fresh,2.95,2.49,2.99,40,Per lb
+2026-11-23,Southeast,Thighs,Antibiotic Free,Fresh,1.99,1.99,1.99,17,Per lb
+2026-11-23,Southeast,Thighs,Conventional,Fresh,1.49,1.49,1.49,103,Per lb
+2026-11-23,Southeast,"Thighs, Boneless/Skinless",Antibiotic Free,Fresh,3.2,2.99,3.49,77,Per lb
+2026-11-23,Southeast,"Thighs, Boneless/Skinless",Conventional,Fresh,3.11,2.99,4.99,50,Per lb
+2026-11-23,Southeast,"Thighs, Boneless/Skinless",Conventional,Fresh,1.58,1.58,1.58,2,Per lb
+2026-11-23,Southeast,V-Cut Wings,Conventional,Fresh,2.99,2.99,2.99,302,Per lb
+2026-11-23,Southeast,"V-Cut Wings, IQF",Conventional,Frozen,1.99,1.99,1.99,1,Per lb
+2026-11-23,Southeast,Whole Bagged Fryer,"ABF, Pasture Raised",Fresh,3.99,3.99,3.99,103,Per lb
+2026-11-23,Southeast,Whole Bagged Fryer,Antibiotic Free,Fresh,1.67,1.58,1.99,327,Per lb
+2026-11-23,Southeast,Whole Bagged Fryer,Conventional,Fresh,1.69,1.29,1.99,46,Per lb
+2026-11-23,Southeast,Whole Bagged Fryer,Kosher,Fresh,2.99,2.99,2.99,58,Per lb
+2026-11-23,Southeast,Whole Baking Hen,Conventional,Fresh,1.53,0.99,1.99,182,Per lb
+2026-11-23,Southeast,Whole Cornish Hen,Antibiotic Free,Frozen,3.63,3.63,3.63,182,Per lb
+2026-11-23,Southeast,Whole Cornish Hen,Conventional,Fresh,4.77,3.19,4.8,60,Per lb
+2026-11-23,Southeast,"Whole Rotisserie Chicken, < 2 Lbs",Conventional,Prepared,7.87,5.0,8.99,1337,Each
+2026-11-23,Southwest,Breast Tenders,Antibiotic Free,Fresh,6.07,4.69,7.99,282,Per lb
+2026-11-23,Southwest,Breast Tenders,Conventional,Fresh,4.0,4.0,4.0,169,Per lb
+2026-11-23,Southwest,Breast Tenders,Conventional,Fresh,2.5,2.5,2.5,169,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless","ABF, Free Range",Fresh,6.99,6.99,6.99,17,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,6.99,6.99,6.99,118,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless",Antibiotic Free,Fresh,5.62,4.99,5.99,288,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless",Conventional,Fresh,2.79,2.49,2.99,105,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless",Conventional,Fresh,2.14,1.99,2.47,230,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless",USDA Organic,Fresh,8.99,8.99,8.99,17,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless, Marinated",Conventional,Fresh,4.49,4.49,4.49,12,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless, Thin-Sliced",Antibiotic Free,Fresh,6.99,6.99,6.99,118,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,4.0,3.99,4.0,298,Per lb
+2026-11-23,Southwest,"Breast, Boneless/Skinless, Thin-Sliced",Conventional,Fresh,2.78,2.5,3.49,235,Per lb
+2026-11-23,Southwest,Drumsticks,Conventional,Fresh,1.45,1.29,1.79,302,Per lb
+2026-11-23,Southwest,Drumsticks,Conventional,Fresh,1.33,0.97,1.79,129,Per lb
+2026-11-23,Southwest,Fried/Baked Breast Tenders,Conventional,Prepared,7.97,7.97,7.97,51,Per lb
+2026-11-23,Southwest,"Fried/Baked Chicken, Dark",Conventional,Prepared,7.44,7.44,7.44,89,Each
+2026-11-23,Southwest,"Fried/Baked Chicken, Mixed",Conventional,Prepared,8.99,8.99,8.99,98,Each
+2026-11-23,Southwest,"Fried/Baked Wings, Bone-In",Conventional,Prepared,5.26,4.99,5.49,139,Per lb
+2026-11-23,Southwest,Ground Chicken,"USDA Organic, Free Range",Fresh,6.99,6.99,6.99,17,Per lb
+2026-11-23,Southwest,"Leg Meat, Boneless/Skinless",Conventional,Fresh,3.29,3.29,3.29,64,Per lb
+2026-11-23,Southwest,"Leg Meat, Boneless/Skinless",Conventional,Fresh,2.49,2.48,2.49,110,Per lb
+2026-11-23,Southwest,"Leg Meat, Boneless/Skinless, Marinated",Conventional,Fresh,3.29,3.29,3.29,64,Per lb
+2026-11-23,Southwest,Leg Quarters,Conventional,Fresh,0.79,0.79,0.79,13,Per lb
+2026-11-23,Southwest,Leg Quarters,Conventional,Fresh,1.1,0.69,1.69,125,Per lb
+2026-11-23,Southwest,"Party Wings, Flats and Drums",USDA Organic,Fresh,4.99,4.99,4.99,17,Per lb
+2026-11-23,Southwest,"Split Breast, Bone-In",Conventional,Fresh,1.99,1.99,1.99,66,Per lb
+2026-11-23,Southwest,Thighs,Conventional,Fresh,1.56,1.49,1.79,173,Per lb
+2026-11-23,Southwest,Thighs,Conventional,Frozen,1.29,1.29,1.29,45,Per lb
+2026-11-23,Southwest,Thighs,USDA Organic,Fresh,5.49,5.49,5.49,17,Per lb
+2026-11-23,Southwest,"Thighs, Boneless/Skinless",Conventional,Fresh,2.24,1.97,3.49,62,Per lb
+2026-11-23,Southwest,V-Cut Wings,Conventional,Fresh,4.0,4.0,4.0,169,Per lb
+2026-11-23,Southwest,V-Cut Wings,Conventional,Fresh,2.5,2.5,2.5,169,Per lb
+2026-11-23,Southwest,Whole Bagged Fryer,"ABF, Pasture Raised",Fresh,3.99,3.99,3.99,228,Per lb
+2026-11-23,Southwest,Whole Bagged Fryer,Antibiotic Free,Fresh,1.92,1.59,1.99,162,Per lb
+2026-11-23,Southwest,Whole Bagged Fryer,Conventional,Fresh,1.37,0.99,2.99,124,Per lb
+2026-11-23,Southwest,Whole Bagged Fryer,USDA Organic,Fresh,4.59,4.59,4.59,14,Per lb
+2026-11-23,Southwest,Whole Baking Hen,Conventional,Fresh,3.99,3.99,3.99,65,Per lb
+2026-11-23,Southwest,Whole Cornish Hen,Conventional,Fresh,2.4,2.4,2.4,64,Per lb
+2026-11-23,Southwest,"Whole Rotisserie Chicken, < 2 Lbs",Conventional,Prepared,8.63,7.99,8.99,140,Each

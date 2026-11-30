@@ -51205,3 +51205,174 @@ report_date,region,type,environment,package_size,quality_grade,price_avg,price_m
 2026-11-16,Southwest,Large White,Nutritionally Enhanced (Omega-3),12,A,2.99,2.99,2.99,13,Per Carton
 2026-11-16,Southwest,Large White,Nutritionally Enhanced (Omega-3),20,AA,8.97,8.97,8.97,135,Per Carton
 2026-11-16,Southwest,Medium White,Conventional,30,A,1.99,1.99,1.99,45,Per Carton
+2026-11-23,Alaska,Large Brown,Cage-Free,12,A,4.99,4.99,4.99,12,Per Carton
+2026-11-23,Alaska,Large Brown,Nutritionally Enhanced (Omega-3),18,A,6.99,6.99,6.99,10,Per Carton
+2026-11-23,Alaska,Large Brown,USDA Organic,12,A,5.99,5.99,5.99,2,Per Carton
+2026-11-23,Alaska,Large White,Cage-Free,12,AA,1.49,1.49,1.49,11,Per Carton
+2026-11-23,Hawaii,Extra Large Brown,Pasture Raised,12,A,7.07,7.07,7.07,4,Per Carton
+2026-11-23,Hawaii,Extra Large Brown,"USDA Organic, Pasture Raised",12,A,10.41,10.41,10.41,4,Per Carton
+2026-11-23,Hawaii,Large Brown,Cage-Free,12,A,4.99,4.99,4.99,23,Per Carton
+2026-11-23,Hawaii,Large Brown,Pasture Raised,12,A,6.23,6.23,6.23,4,Per Carton
+2026-11-23,Hawaii,Large Brown,"USDA Organic, Pasture Raised",12,A,9.16,9.16,9.16,4,Per Carton
+2026-11-23,Midwest,Egg Nog,Conventional,16 oz,Ungraded/Other,5.4,4.99,5.99,22,Per Carton
+2026-11-23,Midwest,Egg Nog,Conventional,32 oz,Ungraded/Other,4.28,2.99,5.79,416,Per Carton
+2026-11-23,Midwest,Egg Nog,Conventional,64 oz,Ungraded/Other,4.23,4.0,4.99,48,Per Carton
+2026-11-23,Midwest,Extra Large Brown,Pasture Raised,12,A,7.07,7.07,7.07,66,Per Carton
+2026-11-23,Midwest,Extra Large Brown,"USDA Organic, Pasture Raised",12,A,10.41,10.41,10.41,66,Per Carton
+2026-11-23,Midwest,Extra Large White,Conventional,12,A,0.99,0.99,0.99,16,Per Carton
+2026-11-23,Midwest,Large Brown,Cage-Free,12,A,3.56,2.99,4.99,57,Per Carton
+2026-11-23,Midwest,Large Brown,Free Range,12,A,5.63,3.99,5.99,257,Per Carton
+2026-11-23,Midwest,Large Brown,Pasture Raised,12,A,6.0,3.99,7.49,439,Per Carton
+2026-11-23,Midwest,Large Brown,USDA Organic,12,A,4.0,3.99,5.99,276,Per Carton
+2026-11-23,Midwest,Large Brown,"USDA Organic, Free Range",12,A,6.99,6.99,6.99,16,Per Carton
+2026-11-23,Midwest,Large Brown,"USDA Organic, Free Range",6,A,2.99,2.99,2.99,271,Per Carton
+2026-11-23,Midwest,Large Brown,"USDA Organic, Pasture Raised",12,A,9.16,9.16,9.16,66,Per Carton
+2026-11-23,Midwest,Large White,Cage-Free,12,A,1.54,0.88,2.0,395,Per Carton
+2026-11-23,Midwest,Large White,Cage-Free,18,AA,1.99,1.99,1.99,1,Per Carton
+2026-11-23,Midwest,Large White,Cage-Free,60,AA,8.99,8.99,8.99,11,Per Carton
+2026-11-23,Midwest,Large White,Conventional,12,AA,1.49,1.49,1.49,11,Per Carton
+2026-11-23,Midwest,Large White,Conventional,18,A,1.99,1.99,1.99,21,Per Carton
+2026-11-23,Midwest,Large White,Conventional,30,A,3.99,3.99,3.99,21,Per Carton
+2026-11-23,Midwest,Large White,Nutritionally Enhanced (Omega-3),12,A,3.49,3.49,3.49,51,Per Carton
+2026-11-23,NATIONAL,Egg Nog,Conventional,16 oz,,5.41,4.99,5.99,26,Per Carton
+2026-11-23,NATIONAL,Egg Nog,Conventional,32 oz,,3.96,2.99,5.79,954,Per Carton
+2026-11-23,NATIONAL,Egg Nog,Conventional,64 oz,,5.79,3.99,6.99,1010,Per Carton
+2026-11-23,NATIONAL,Egg Nog,USDA Organic,32 oz,,5.99,5.99,5.99,17,Per Carton
+2026-11-23,NATIONAL,Extra Large Brown,Pasture Raised,12,,7.07,7.07,7.07,527,Per Carton
+2026-11-23,NATIONAL,Extra Large Brown,USDA Organic,12,,4.99,4.99,4.99,365,Per Carton
+2026-11-23,NATIONAL,Extra Large Brown,"USDA Organic, Pasture Raised",12,,10.41,10.41,10.41,527,Per Carton
+2026-11-23,NATIONAL,Extra Large White,Conventional,12,,0.99,0.99,0.99,16,Per Carton
+2026-11-23,NATIONAL,Extra Large White,Conventional,18,,2.47,2.47,2.47,75,Per Carton
+2026-11-23,NATIONAL,Extra Large White,Nutritionally Enhanced (Omega-3),12,,3.99,3.99,3.99,166,Per Carton
+2026-11-23,NATIONAL,Extra Large White,Nutritionally Enhanced (Omega-3),18,,5.79,5.79,5.79,129,Per Carton
+2026-11-23,NATIONAL,Jumbo White,Conventional,12,,1.78,1.78,1.78,39,Per Carton
+2026-11-23,NATIONAL,Large Brown,Cage-Free,12,,4.55,2.99,4.99,1190,Per Carton
+2026-11-23,NATIONAL,Large Brown,Free Range,12,,4.76,3.99,5.99,1157,Per Carton
+2026-11-23,NATIONAL,Large Brown,Free Range,18,,6.61,6.49,6.99,269,Per Carton
+2026-11-23,NATIONAL,Large Brown,Nutritionally Enhanced (Omega-3),12,,3.56,2.99,3.69,94,Per Carton
+2026-11-23,NATIONAL,Large Brown,Nutritionally Enhanced (Omega-3),18,,6.99,6.99,6.99,75,Per Carton
+2026-11-23,NATIONAL,Large Brown,Pasture Raised,12,,5.89,3.98,7.99,3208,Per Carton
+2026-11-23,NATIONAL,Large Brown,Pasture Raised,18,,5.99,5.99,5.99,484,Per Carton
+2026-11-23,NATIONAL,Large Brown,USDA Organic,12,,4.96,3.18,5.99,1645,Per Carton
+2026-11-23,NATIONAL,Large Brown,USDA Organic,18,,5.99,5.99,5.99,256,Per Carton
+2026-11-23,NATIONAL,Large Brown,"USDA Organic, Free Range",12,,5.6,3.98,6.99,812,Per Carton
+2026-11-23,NATIONAL,Large Brown,"USDA Organic, Free Range",6,,2.99,2.99,2.99,467,Per Carton
+2026-11-23,NATIONAL,Large Brown,"USDA Organic, Pasture Raised",12,,8.12,6.99,9.16,1011,Per Carton
+2026-11-23,NATIONAL,Large Brown,"USDA Organic, Regenerative",12,,6.99,6.99,6.99,484,Per Carton
+2026-11-23,NATIONAL,Large Brown,Vegetarian-Fed,12,,2.81,2.5,3.0,66,Per Carton
+2026-11-23,NATIONAL,Large White,Cage-Free,12,,1.48,0.88,3.99,1422,Per Carton
+2026-11-23,NATIONAL,Large White,Cage-Free,18,,2.22,1.99,2.79,807,Per Carton
+2026-11-23,NATIONAL,Large White,Cage-Free,60,,8.99,8.99,8.99,100,Per Carton
+2026-11-23,NATIONAL,Large White,Conventional,12,,1.43,0.97,1.49,1673,Per Carton
+2026-11-23,NATIONAL,Large White,Conventional,18,,1.81,1.49,1.99,272,Per Carton
+2026-11-23,NATIONAL,Large White,Conventional,20,,2.07,2.07,2.07,74,Per Carton
+2026-11-23,NATIONAL,Large White,Conventional,30,,3.99,3.99,3.99,21,Per Carton
+2026-11-23,NATIONAL,Large White,Conventional,60,,5.99,5.99,5.99,29,Per Carton
+2026-11-23,NATIONAL,Large White,Nutritionally Enhanced (Omega-3),12,,3.7,2.5,4.99,781,Per Carton
+2026-11-23,NATIONAL,Large White,Nutritionally Enhanced (Omega-3),18,,5.4,5.24,5.49,65,Per Carton
+2026-11-23,NATIONAL,Large White,Nutritionally Enhanced (Omega-3),20,,8.97,8.97,8.97,135,Per Carton
+2026-11-23,NATIONAL,Liquid Egg White,Cage-Free,16 oz,,4.49,4.49,4.49,127,Per Carton
+2026-11-23,NATIONAL,Medium White,Conventional,30,,1.99,1.99,1.99,45,Per Carton
+2026-11-23,Northeast,Egg Nog,Conventional,32 oz,Ungraded/Other,3.56,3.49,3.99,417,Per Carton
+2026-11-23,Northeast,Egg Nog,Conventional,64 oz,Ungraded/Other,6.21,5.49,6.99,468,Per Carton
+2026-11-23,Northeast,Extra Large Brown,Pasture Raised,12,A,7.07,7.07,7.07,146,Per Carton
+2026-11-23,Northeast,Extra Large Brown,USDA Organic,12,A,4.99,4.99,4.99,365,Per Carton
+2026-11-23,Northeast,Extra Large Brown,"USDA Organic, Pasture Raised",12,A,10.41,10.41,10.41,146,Per Carton
+2026-11-23,Northeast,Extra Large White,Nutritionally Enhanced (Omega-3),12,A,3.99,3.99,3.99,108,Per Carton
+2026-11-23,Northeast,Large Brown,Cage-Free,12,A,3.57,2.99,4.99,256,Per Carton
+2026-11-23,Northeast,Large Brown,Free Range,12,A,4.32,3.99,4.99,541,Per Carton
+2026-11-23,Northeast,Large Brown,Free Range,18,A,6.49,6.49,6.49,192,Per Carton
+2026-11-23,Northeast,Large Brown,Nutritionally Enhanced (Omega-3),12,A,3.5,3.5,3.5,17,Per Carton
+2026-11-23,Northeast,Large Brown,Pasture Raised,12,A,5.38,3.99,6.99,1264,Per Carton
+2026-11-23,Northeast,Large Brown,Pasture Raised,18,A,5.99,5.99,5.99,23,Per Carton
+2026-11-23,Northeast,Large Brown,USDA Organic,12,A,4.99,4.99,4.99,387,Per Carton
+2026-11-23,Northeast,Large Brown,USDA Organic,18,A,5.99,5.99,5.99,22,Per Carton
+2026-11-23,Northeast,Large Brown,"USDA Organic, Free Range",12,A,6.08,5.99,6.29,507,Per Carton
+2026-11-23,Northeast,Large Brown,"USDA Organic, Pasture Raised",12,A,8.86,6.99,9.16,169,Per Carton
+2026-11-23,Northeast,Large Brown,"USDA Organic, Regenerative",12,A,6.99,6.99,6.99,23,Per Carton
+2026-11-23,Northeast,Large Brown,Vegetarian-Fed,12,A,2.81,2.5,3.0,66,Per Carton
+2026-11-23,Northeast,Large White,Cage-Free,12,A,3.99,3.99,3.99,41,Per Carton
+2026-11-23,Northeast,Large White,Cage-Free,18,A,2.79,2.79,2.79,182,Per Carton
+2026-11-23,Northeast,Large White,Conventional,18,A,1.49,1.49,1.49,38,Per Carton
+2026-11-23,Northeast,Large White,Nutritionally Enhanced (Omega-3),12,A,3.34,2.99,3.99,330,Per Carton
+2026-11-23,Northeast,Liquid Egg White,Cage-Free,16 oz,Ungraded/Other,4.49,4.49,4.49,127,Per Carton
+2026-11-23,Northwest,Egg Nog,Conventional,32 oz,Ungraded/Other,4.99,4.99,4.99,11,Per Carton
+2026-11-23,Northwest,Egg Nog,Conventional,64 oz,Ungraded/Other,5.99,5.99,5.99,24,Per Carton
+2026-11-23,Northwest,Extra Large Brown,Pasture Raised,12,A,7.07,7.07,7.07,23,Per Carton
+2026-11-23,Northwest,Extra Large Brown,"USDA Organic, Pasture Raised",12,A,10.41,10.41,10.41,23,Per Carton
+2026-11-23,Northwest,Large Brown,Cage-Free,12,A,4.99,4.99,4.99,307,Per Carton
+2026-11-23,Northwest,Large Brown,Free Range,12,A,5.42,4.99,5.49,85,Per Carton
+2026-11-23,Northwest,Large Brown,Pasture Raised,12,A,5.9,4.99,6.23,175,Per Carton
+2026-11-23,Northwest,Large Brown,Pasture Raised,18,A,5.99,5.99,5.99,4,Per Carton
+2026-11-23,Northwest,Large Brown,USDA Organic,12,A,5.99,5.99,5.99,112,Per Carton
+2026-11-23,Northwest,Large Brown,"USDA Organic, Free Range",6,A,2.99,2.99,2.99,31,Per Carton
+2026-11-23,Northwest,Large Brown,"USDA Organic, Pasture Raised",12,A,8.84,6.99,9.16,27,Per Carton
+2026-11-23,Northwest,Large Brown,"USDA Organic, Regenerative",12,A,6.99,6.99,6.99,4,Per Carton
+2026-11-23,Northwest,Large White,Cage-Free,12,AA,1.49,1.49,1.49,175,Per Carton
+2026-11-23,Northwest,Large White,Cage-Free,18,AA,1.99,1.99,1.99,108,Per Carton
+2026-11-23,Northwest,Large White,Conventional,12,AA,1.46,0.99,1.49,15,Per Carton
+2026-11-23,Northwest,Large White,Nutritionally Enhanced (Omega-3),18,A,5.4,5.24,5.49,65,Per Carton
+2026-11-23,Southcentral,Egg Nog,Conventional,32 oz,Ungraded/Other,4.44,3.69,4.48,43,Per Carton
+2026-11-23,Southcentral,Egg Nog,Conventional,64 oz,Ungraded/Other,4.69,3.99,5.99,237,Per Carton
+2026-11-23,Southcentral,Extra Large Brown,Pasture Raised,12,A,7.07,7.07,7.07,81,Per Carton
+2026-11-23,Southcentral,Extra Large Brown,"USDA Organic, Pasture Raised",12,A,10.41,10.41,10.41,81,Per Carton
+2026-11-23,Southcentral,Extra Large White,Conventional,18,A,2.47,2.47,2.47,75,Per Carton
+2026-11-23,Southcentral,Extra Large White,Nutritionally Enhanced (Omega-3),18,A,5.79,5.79,5.79,129,Per Carton
+2026-11-23,Southcentral,Large Brown,Cage-Free,12,A,4.64,3.49,4.99,124,Per Carton
+2026-11-23,Southcentral,Large Brown,Free Range,12,A,4.85,4.79,4.99,180,Per Carton
+2026-11-23,Southcentral,Large Brown,Pasture Raised,12,A,6.38,5.99,7.99,173,Per Carton
+2026-11-23,Southcentral,Large Brown,Pasture Raised,18,A,5.99,5.99,5.99,126,Per Carton
+2026-11-23,Southcentral,Large Brown,USDA Organic,12,A,5.99,5.99,5.99,68,Per Carton
+2026-11-23,Southcentral,Large Brown,"USDA Organic, Free Range",6,A,2.99,2.99,2.99,142,Per Carton
+2026-11-23,Southcentral,Large Brown,"USDA Organic, Pasture Raised",12,A,7.84,6.99,9.16,207,Per Carton
+2026-11-23,Southcentral,Large Brown,"USDA Organic, Regenerative",12,A,6.99,6.99,6.99,126,Per Carton
+2026-11-23,Southcentral,Large White,Cage-Free,12,AA,1.49,1.49,1.49,152,Per Carton
+2026-11-23,Southcentral,Large White,Cage-Free,18,AA,1.99,1.99,1.99,68,Per Carton
+2026-11-23,Southcentral,Large White,Conventional,12,A,1.46,0.99,1.49,258,Per Carton
+2026-11-23,Southcentral,Large White,Conventional,18,A,1.84,1.66,1.99,213,Per Carton
+2026-11-23,Southcentral,Large White,Conventional,60,A,5.99,5.99,5.99,29,Per Carton
+2026-11-23,Southcentral,Large White,Nutritionally Enhanced (Omega-3),12,A,2.93,2.5,4.99,127,Per Carton
+2026-11-23,Southeast,Egg Nog,Conventional,16 oz,Ungraded/Other,5.49,4.99,5.99,4,Per Carton
+2026-11-23,Southeast,Egg Nog,Conventional,32 oz,Ungraded/Other,5.79,5.79,5.79,2,Per Carton
+2026-11-23,Southeast,Egg Nog,Conventional,64 oz,Ungraded/Other,5.85,4.0,5.99,28,Per Carton
+2026-11-23,Southeast,Extra Large Brown,Pasture Raised,12,A,7.07,7.07,7.07,95,Per Carton
+2026-11-23,Southeast,Extra Large Brown,"USDA Organic, Pasture Raised",12,A,10.41,10.41,10.41,95,Per Carton
+2026-11-23,Southeast,Extra Large White,Nutritionally Enhanced (Omega-3),12,A,3.99,3.99,3.99,58,Per Carton
+2026-11-23,Southeast,Jumbo White,Conventional,12,A,1.78,1.78,1.78,39,Per Carton
+2026-11-23,Southeast,Large Brown,Cage-Free,12,A,4.31,2.99,4.99,56,Per Carton
+2026-11-23,Southeast,Large Brown,Free Range,12,A,4.99,4.99,4.99,17,Per Carton
+2026-11-23,Southeast,Large Brown,Free Range,18,A,6.49,6.49,6.49,12,Per Carton
+2026-11-23,Southeast,Large Brown,Pasture Raised,12,A,6.55,3.98,7.99,652,Per Carton
+2026-11-23,Southeast,Large Brown,Pasture Raised,18,A,5.99,5.99,5.99,103,Per Carton
+2026-11-23,Southeast,Large Brown,USDA Organic,12,A,4.18,3.18,4.99,422,Per Carton
+2026-11-23,Southeast,Large Brown,USDA Organic,18,A,5.99,5.99,5.99,234,Per Carton
+2026-11-23,Southeast,Large Brown,"USDA Organic, Free Range",12,A,4.68,3.98,5.99,289,Per Carton
+2026-11-23,Southeast,Large Brown,"USDA Organic, Pasture Raised",12,A,8.03,6.99,9.16,198,Per Carton
+2026-11-23,Southeast,Large Brown,"USDA Organic, Regenerative",12,A,6.99,6.99,6.99,103,Per Carton
+2026-11-23,Southeast,Large White,Cage-Free,18,A,2.79,2.79,2.79,17,Per Carton
+2026-11-23,Southeast,Large White,Conventional,12,A,1.44,0.99,1.49,479,Per Carton
+2026-11-23,Southeast,Large White,Nutritionally Enhanced (Omega-3),12,A,4.6,2.5,4.99,260,Per Carton
+2026-11-23,Southwest,Egg Nog,Conventional,32 oz,Ungraded/Other,3.99,3.99,3.99,65,Per Carton
+2026-11-23,Southwest,Egg Nog,Conventional,64 oz,Ungraded/Other,6.43,3.99,6.99,205,Per Carton
+2026-11-23,Southwest,Egg Nog,USDA Organic,32 oz,Ungraded/Other,5.99,5.99,5.99,17,Per Carton
+2026-11-23,Southwest,Extra Large Brown,Pasture Raised,12,A,7.07,7.07,7.07,112,Per Carton
+2026-11-23,Southwest,Extra Large Brown,"USDA Organic, Pasture Raised",12,A,10.41,10.41,10.41,112,Per Carton
+2026-11-23,Southwest,Large Brown,Cage-Free,12,A,4.99,4.99,4.99,355,Per Carton
+2026-11-23,Southwest,Large Brown,Free Range,12,A,3.99,3.99,3.99,77,Per Carton
+2026-11-23,Southwest,Large Brown,Free Range,18,A,6.99,6.99,6.99,65,Per Carton
+2026-11-23,Southwest,Large Brown,Nutritionally Enhanced (Omega-3),12,A,3.57,2.99,3.69,77,Per Carton
+2026-11-23,Southwest,Large Brown,Nutritionally Enhanced (Omega-3),18,A,6.99,6.99,6.99,65,Per Carton
+2026-11-23,Southwest,Large Brown,Pasture Raised,12,A,6.04,5.99,6.23,501,Per Carton
+2026-11-23,Southwest,Large Brown,Pasture Raised,18,A,5.99,5.99,5.99,228,Per Carton
+2026-11-23,Southwest,Large Brown,USDA Organic,12,A,5.99,5.99,5.99,378,Per Carton
+2026-11-23,Southwest,Large Brown,"USDA Organic, Free Range",6,A,2.99,2.99,2.99,23,Per Carton
+2026-11-23,Southwest,Large Brown,"USDA Organic, Pasture Raised",12,A,7.7,6.99,9.16,340,Per Carton
+2026-11-23,Southwest,Large Brown,"USDA Organic, Regenerative",12,A,6.99,6.99,6.99,228,Per Carton
+2026-11-23,Southwest,Large White,Cage-Free,12,A,1.41,1.25,1.49,192,Per Carton
+2026-11-23,Southwest,Large White,Cage-Free,18,A,2.49,2.49,2.49,51,Per Carton
+2026-11-23,Southwest,Large White,Cage-Free,60,AA,8.99,8.99,8.99,89,Per Carton
+2026-11-23,Southwest,Large White,Conventional,12,AA,1.43,0.99,1.49,120,Per Carton
+2026-11-23,Southwest,Large White,Conventional,20,AA,2.07,2.07,2.07,74,Per Carton
+2026-11-23,Southwest,Large White,Nutritionally Enhanced (Omega-3),12,A,2.99,2.99,2.99,13,Per Carton
+2026-11-23,Southwest,Large White,Nutritionally Enhanced (Omega-3),20,AA,8.97,8.97,8.97,135,Per Carton
+2026-11-23,Southwest,Medium White,Conventional,30,A,1.99,1.99,1.99,45,Per Carton
