@@ -97,6 +97,7 @@ a{color:inherit}
 
 .iaa-header-title{
   flex:1;
+  margin:0;
   color:var(--navy);
   font-size:clamp(1.6rem,3.2vw,2.8rem);
   font-weight:700;
@@ -813,6 +814,87 @@ a{color:inherit}
   text-underline-offset:2px;
 }
 
+.card-foot{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:10px 24px;
+}
+
+.card-foot .card-source{flex:1 1 auto;min-width:0}
+
+.card-note{
+  margin-top:4px;
+  color:#708391;
+  font-size:.72rem;
+  line-height:1.5;
+}
+
+.chart-download{position:relative;flex:0 0 auto}
+
+.chart-download-toggle{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:5px 10px;
+  border:1px solid rgba(1,48,70,.14);
+  background:rgba(255,255,255,.5);
+  color:#55697a;
+  font:inherit;
+  font-size:.74rem;
+  font-weight:700;
+  cursor:pointer;
+  transition:all .15s ease;
+}
+
+.chart-download-toggle:hover,
+.chart-download.is-open .chart-download-toggle{
+  color:var(--navy);
+  border-color:rgba(246,133,31,.45);
+  background:#fffaf2;
+}
+
+.chart-download-options{
+  display:none;
+  position:absolute;
+  right:0;
+  bottom:calc(100% + 6px);
+  z-index:20;
+  width:230px;
+  padding:6px;
+  background:#fff;
+  border:1px solid rgba(1,48,70,.14);
+  box-shadow:0 14px 30px rgba(1,48,70,.16);
+}
+
+.chart-download.is-open .chart-download-options{display:block}
+
+.chart-download-options button{
+  display:block;
+  width:100%;
+  padding:8px 10px;
+  border:0;
+  background:none;
+  color:var(--navy);
+  font:inherit;
+  text-align:left;
+  cursor:pointer;
+}
+
+.chart-download-options button:hover,
+.chart-download-options button:focus-visible{background:var(--paper)}
+
+.chart-download-options strong{display:block;font-size:.84rem}
+.chart-download-options span{display:block;margin-top:1px;color:var(--muted);font-size:.72rem}
+
+.chart-download-toggle:focus-visible,
+.chart-download-options button:focus-visible,
+.range-btn:focus-visible,
+.mode-btn:focus-visible{
+  outline:2px solid var(--orange);
+  outline-offset:2px;
+}
+
 .note-card{
   display:flex;
   align-items:center;
@@ -986,6 +1068,9 @@ a{color:inherit}
   .card h3{font-size:1rem;padding:0 4px}
   .card .sub{font-size:.8rem;margin:4px 4px 8px;padding:0}
   .card-source{font-size:.64rem;padding:0 4px}
+  .card-note{font-size:.64rem;padding:0 4px}
+  .card-foot{gap:8px 12px}
+  .chart-download-toggle{padding:4px 8px;font-size:.68rem}
 
   .chart-toolbar{gap:6px;margin:-2px 4px 8px}
   .range-btn{padding:4px 8px;font-size:.7rem}

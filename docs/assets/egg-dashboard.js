@@ -24,6 +24,15 @@ function fmtCompactMillions(value) {
   return `${fmtNum(value, Number.isInteger(value) ? 0 : 1)}M`;
 }
 
+/* Preferred axis limits, widened in whole steps when the data runs past them. */
+function axisLimits(values, min, max, step) {
+  const present = values.filter(v => v != null && Number.isFinite(v));
+  return [
+    Math.min(min, Math.floor(Math.min(...present) / step) * step),
+    Math.max(max, Math.ceil(Math.max(...present) / step) * step)
+  ];
+}
+
 function slugifyText(value) {
   return String(value || '')
     .toLowerCase()
@@ -49,7 +58,7 @@ function setChartSources() {
     turnoverChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php" target="_blank" rel="noreferrer">USDA NASS Chickens and Eggs</a>',
     turnoverRateChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php" target="_blank" rel="noreferrer">USDA NASS Chickens and Eggs</a>',
     moltChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php" target="_blank" rel="noreferrer">USDA NASS Chickens and Eggs</a>',
-    compositionChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.ams.usda.gov/market-news/egg-markets" target="_blank" rel="noreferrer">USDA AMS Egg Markets</a> and <a href="https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php" target="_blank" rel="noreferrer">USDA NASS Chickens and Eggs</a>',
+    compositionChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.ams.usda.gov/mnreports/pymcagefree.pdf" target="_blank" rel="noreferrer">USDA AMS Monthly Cage-Free Shell Egg Report</a> and <a href="https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php" target="_blank" rel="noreferrer">USDA NASS Chickens and Eggs</a>',
     breederFlockChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php" target="_blank" rel="noreferrer">USDA NASS Chickens and Eggs</a>',
     chicksChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php" target="_blank" rel="noreferrer">USDA NASS Chickens and Eggs</a>',
     chicksTrendChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php" target="_blank" rel="noreferrer">USDA NASS Chickens and Eggs</a>',
@@ -430,10 +439,20 @@ function renderEuPenetrationChart() {
         : 'Share of EU commercial layer hens sexed in-ovo, as of June 1, 2026';
     }
     const series = activeSeries(), color = activeColor();
+    const estimates = series.base.map(([x, value]) => {
+      const range = nearestBand(series, x);
+      return [dateForX(x), value, range && range[1] !== range[2] ? range[1] : '', range && range[1] !== range[2] ? range[2] : ''];
+    });
+    canvas.setAttribute('aria-label', `EU In-Ovo Sexing Market Penetration. Line chart. ${subtitle ? subtitle.textContent : ''}. `
+      + estimates.map(([date, value, low, high]) => `${date}: ${value}%${low === '' ? '' : `, range ${low}% to ${high}%`}`).join('. ') + '.');
     const bandEdge = { borderColor: 'transparent', borderWidth: 0, pointRadius: 0, pointHoverRadius: 0, tension: 0.12, order: 10 };
     charts.euPenetrationChart = new Chart(canvas, {
       type: 'line',
       data: {
+        exportTable: {
+          header: ['Date', `${activeLabel()} (% of hens)`, 'Low estimate', 'High estimate'],
+          rows: estimates
+        },
         datasets: [
           Object.assign({ label: '__low', data: series.band.map(b => ({ x: b[0], y: b[1] })), backgroundColor: 'transparent', fill: false }, bandEdge),
           Object.assign({ label: '__high', data: series.band.map(b => ({ x: b[0], y: b[2] })), backgroundColor: C.band, fill: '-1' }, bandEdge),
@@ -503,7 +522,6 @@ async function bootEggDashboard() {
   const response = await fetch(`data.json?v=${Date.now()}`);
   const D = await response.json();
 
-  document.title = `Egg Industry Dashboard — ${D.updated}`;
   setText('updatedStamp', D.updated);
   setText('coverageStamp', 'Monthly chartbook-inspired egg market view');
   setText('statusStamp', 'Fresh USDA + APHIS series powering egg supply, disease, and price monitoring');
@@ -543,6 +561,7 @@ async function bootEggDashboard() {
       const raw = D.retail_egg_feature.rate;
       const rolled = rollingAverage(D.retail_egg_feature.rate, 4);
       const { start, end } = getRangeSlice(dates, range);
+      const [yMin, yMax] = axisLimits(raw.slice(start, end), 0, 60, 10);
       renderEggLineChart(
         'retailFeatureChart',
         dates.slice(start, end),
@@ -557,7 +576,7 @@ async function bootEggDashboard() {
           dataset('4-week average', rolled.slice(start, end), DASH_COLORS.orange, { order: 0 })
         ],
         'Feature rate (%)',
-        { yMax: 60 }
+        { yMin, yMax }
       );
     }
   });
@@ -570,12 +589,14 @@ async function bootEggDashboard() {
       const { start, end } = getRangeSlice(D.nass_pullets.dates, range);
       const minStart = D.nass_pullets.dates.findIndex(date => date >= '2016-01');
       const clampedStart = range === 'all' && minStart !== -1 ? Math.max(start, minStart) : start;
+      const pullets = D.nass_pullets.values.slice(clampedStart, end).map(v => v / 1e6);
+      const [yMin, yMax] = axisLimits(pullets, 110, 150, 5);
       renderBarChart(
         'pulletClimbChart',
         D.nass_pullets.dates.slice(clampedStart, end),
-        [dataset('Pullets', D.nass_pullets.values.slice(clampedStart, end).map(v => v / 1e6), DASH_COLORS.navy, { backgroundColor: DASH_COLORS.navy, borderWidth: 1 })],
+        [dataset('Pullets', pullets, DASH_COLORS.navy, { backgroundColor: DASH_COLORS.navy, borderWidth: 1 })],
         'Pullets',
-        { yMin: 112, yMax: 148, yTickCallback: value => fmtCompactMillions(value) }
+        { yMin, yMax, yTickCallback: value => fmtCompactMillions(value) }
       );
     }
   });
@@ -666,6 +687,7 @@ async function bootEggDashboard() {
     defaultRange: '5y',
     renderer(range) {
       const payload = seasonalPayload(D.nass_egg_production.dates_table, D.nass_egg_production.table.map(v => v / 1e9), range, 2010);
+      const [yMin, yMax] = axisLimits([...payload.previousValues, ...payload.currentValues, ...payload.averageValues], 6.5, 8.5, 0.5);
       renderMixedChart(
         'monthlyProdChart',
         MON_SHORT,
@@ -685,7 +707,7 @@ async function bootEggDashboard() {
         ],
         'Billion eggs',
         undefined,
-        { yMin: 6.5, yMax: 8.5 }
+        { yMin, yMax }
       );
     }
   });
@@ -699,9 +721,10 @@ async function bootEggDashboard() {
       const values = D.nass_rate_of_lay.table;
       const avg = rollingAverage(values, 12);
       const { start, end } = getRangeSlice(dates, range);
-      const axisBounds = range === 'all'
-        ? { yMin: 75, yMax: 85 }
-        : { yMin: 80, yMax: 84 };
+      const [yMin, yMax] = range === 'all'
+        ? axisLimits(values, 75, 85, 1)
+        : axisLimits(values.slice(start, end), 80, 84, 1);
+      const axisBounds = { yMin, yMax };
       renderMixedChart(
         'rolChart',
         dates.slice(start, end),
@@ -726,6 +749,8 @@ async function bootEggDashboard() {
       const tableProdBillions = alignValues(dates, D.nass_egg_production.dates_table, D.nass_egg_production.table).map(v => v != null ? v / 1e9 : null);
       const brokenShare = brokenEggs.map((value, idx) => value != null && tableProdBillions[idx] ? (value / tableProdBillions[idx]) * 100 : null);
       const { start, end } = getRangeSlice(dates, range);
+      const [yMin, yMax] = axisLimits(brokenEggs.slice(start, end), 1.5, 2.75, 0.25);
+      const [y2Min, y2Max] = axisLimits(brokenShare.slice(start, end), 27, 35, 1);
       renderMixedChart(
         'breakersChart',
         dates.slice(start, end),
@@ -745,10 +770,10 @@ async function bootEggDashboard() {
         'Billion eggs',
         '% of production',
         {
-          yMin: 1.5,
-          yMax: 2.75,
-          y2Min: 27,
-          y2Max: 35,
+          yMin,
+          yMax,
+          y2Min,
+          y2Max,
           tooltip: {
             callbacks: {
               footer(items) {
@@ -764,47 +789,6 @@ async function bootEggDashboard() {
       );
     }
   });
-
-  if ((D.egg_inventory.dates || []).length) {
-    registerRangeControl({
-      chartId: 'eggInventoryChart',
-      options: ['6m', '1y', '3y', 'all'],
-      defaultRange: '1y',
-      renderer(range) {
-        const dates = D.egg_inventory.dates;
-        const { start, end } = getRangeSlice(dates, range);
-        const regionOrder = ['6-Area', 'Midwest (MW)', 'Northeast (NE)', 'Northwest (NW)', 'South Central (SC)', 'Southeast (SE)', 'Southwest (SW)'];
-        const regionColors = {
-          '6-Area': DASH_COLORS.gold,
-          'Midwest (MW)': DASH_COLORS.navy,
-          'Northeast (NE)': DASH_COLORS.sky,
-          'Northwest (NW)': DASH_COLORS.slate,
-          'South Central (SC)': DASH_COLORS.orange,
-          'Southeast (SE)': DASH_COLORS.teal,
-          'Southwest (SW)': DASH_COLORS.redSoft
-        };
-        const seriesKeys = regionOrder.filter(key => D.egg_inventory.series[key]).concat(
-          Object.keys(D.egg_inventory.series).filter(key => !regionOrder.includes(key))
-        );
-        const datasets = seriesKeys.map((key, idx) => dataset(
-          key,
-          D.egg_inventory.series[key].slice(start, end),
-          regionColors[key] || DASH_COLORS.seq[idx % DASH_COLORS.seq.length],
-          key === '6-Area'
-            ? { borderDash: [7, 4] }
-            : {}
-        ));
-        renderEggLineChart(
-          'eggInventoryChart',
-          dates.slice(start, end),
-          datasets,
-          'Cases'
-        );
-      }
-    });
-  } else {
-    showPlaceholder('eggInventoryWrap', 'Weekly shell egg inventory is not loaded in this environment yet.');
-  }
 
   if ((D.eggs_processed.dates || []).length) {
     registerRangeControl({
@@ -972,7 +956,7 @@ async function bootEggDashboard() {
       };
       charts['eggInventoryChart'] = new Chart(invCtx, {
         type: 'line',
-        data: { labels: invLabels, datasets: invSets.map(boostEggLineDataset) },
+        data: { labels: invLabels, exportLabels: invWeekTitles, datasets: invSets.map(boostEggLineDataset) },
         options: invOpts
       });
     } else {
@@ -1121,9 +1105,10 @@ async function bootEggDashboard() {
         totalTurnover: chartTurnover,
         flockSize: chartFlock
       });
+      const [yMin, yMax] = range === 'all' ? [] : axisLimits(chartRates, 5, 14, 1);
       const chartExtra = {
-        yMin: range === 'all' ? undefined : 5,
-        yMax: range === 'all' ? undefined : 14,
+        yMin,
+        yMax,
         tooltip: {
           callbacks: {
             title(items) {
@@ -1186,6 +1171,7 @@ async function bootEggDashboard() {
       renderer(range) {
         const dates = D.cage_free_composition.dates;
         const { start, end } = getRangeSlice(dates, range);
+        const [y2Min, y2Max] = axisLimits(D.cage_free_composition.cage_free_pct.slice(start, end), 15, 50, 5);
         renderEggStackedAreaChart(
           'compositionChart',
           dates.slice(start, end),
@@ -1224,7 +1210,7 @@ async function bootEggDashboard() {
           ],
           'Hens',
           '% cage-free',
-          { y2Min: 15, y2Max: 50, yTickCallback: value => fmtMillionsAxis(value) }
+          { y2Min, y2Max, yTickCallback: value => fmtMillionsAxis(value) }
         );
       }
     });
@@ -1250,6 +1236,7 @@ async function bootEggDashboard() {
         );
         return;
       }
+      const [y2Min, y2Max] = axisLimits(breederLevels.slice(start, end), 3250000, 5000000, 250000);
       renderMixedChart(
         'breederFlockChart',
         dates.slice(start, end),
@@ -1259,7 +1246,7 @@ async function bootEggDashboard() {
         ],
         'Change (hens)',
         'Hens',
-        { y2Min: 3250000, y2Max: 5000000 }
+        { y2Min, y2Max }
       );
     }
   });
@@ -1292,12 +1279,13 @@ async function bootEggDashboard() {
       })] : [])
     ];
     const fallbackYears = [...historyYears, 2025, 2026].filter(year => map[year]).slice(-3);
+    const [yMin, yMax] = axisLimits(comparisonSets.flatMap(set => set.data), 45, 65, 5);
     renderEggLineChart(
       'chicksChart',
       MON_SHORT,
       comparisonSets.length ? comparisonSets : fallbackYears.map(year => dataset(String(year), monthsForYear(map, year), DASH_COLORS.slate)),
       'Chicks',
-      { maxTicks: 12, yMin: 45, yMax: 65, yTickCallback: value => fmtCompactMillions(value) }
+      { maxTicks: 12, yMin, yMax, yTickCallback: value => fmtCompactMillions(value) }
     );
   }
 
@@ -1309,6 +1297,7 @@ async function bootEggDashboard() {
       const dates = D.nass_hatchery.dates_egg;
       const values = D.nass_hatchery.egg_chicks.map(v => v / 1e6);
       const { start, end } = getRangeSlice(dates, range);
+      const [yMin, yMax] = axisLimits(values.slice(start, end), 20, 65, 5);
       renderBarChart(
         'chicksTrendChart',
         dates.slice(start, end),
@@ -1317,7 +1306,7 @@ async function bootEggDashboard() {
           borderWidth: 1
         })],
         'Chicks',
-        { yMin: 20, yMax: 65, yTickCallback: value => fmtCompactMillions(value) }
+        { yMin, yMax, yTickCallback: value => fmtCompactMillions(value) }
       );
     }
   });
@@ -1347,6 +1336,22 @@ async function bootEggDashboard() {
     if (!wDates.length) return;
     const lastDate = wDates[wDates.length - 1];
     wholesaleMode.baseMonth = '2026-01';
+
+    /* USDA leaves out the undergrade price on days with too few sales. After two
+       weeks without one, say so in the legend and under the chart; both clear
+       themselves once USDA publishes a price again. */
+    const undergradeSeries = D.egg_index.series.Undergrades || [];
+    const lastUndergrade = latestNonNull(wDates, undergradeSeries).date;
+    const undergradesStopped = !!lastUndergrade
+      && (new Date(lastDate) - new Date(lastUndergrade)) / 86400000 > 14;
+    const undergradeLabel = undergradesStopped ? `Undergrades (to ${fmtLongDateLabel(lastUndergrade)})` : 'Undergrades';
+    const hasPrices = set => set.data.some(value => value != null);
+    if (undergradesStopped) {
+      const note = document.createElement('div');
+      note.className = 'card-note';
+      note.textContent = `Undergrades: USDA has had too few sales to report a price since ${fmtLongDateLabel(lastUndergrade)}.`;
+      document.getElementById('wholesaleChart').closest('.card').appendChild(note);
+    }
 
     function rebaseWholesale(values, dates, baseMonth) {
       var baseVal = null;
@@ -1407,7 +1412,6 @@ async function bootEggDashboard() {
       const baseMonth = wholesaleMode.baseMonth;
       const cagedRolling = rollingAverage(D.egg_index.series.Caged || [], 5);
       const breakingStock = D.egg_index.series['Breaking Stock'] || [];
-      const undergrades = D.egg_index.series.Undergrades || [];
       var startIdx = 0;
       for (var i = 0; i < wDates.length; i++) {
         if (wDates[i] >= baseMonth) { startIdx = i; break; }
@@ -1415,9 +1419,9 @@ async function bootEggDashboard() {
       const slicedDates = wDates.slice(startIdx);
       const ds = [
         boostEggLineDataset(dataset('Wholesale Price', rebaseWholesale(cagedRolling.slice(startIdx), slicedDates, baseMonth), DASH_COLORS.orange)),
-        boostEggLineDataset(dataset('Breaking Stock', rebaseWholesale(breakingStock.slice(startIdx), slicedDates, baseMonth), DASH_COLORS.lightBlue)),
-        boostEggLineDataset(dataset('Undergrades', rebaseWholesale(undergrades.slice(startIdx), slicedDates, baseMonth), DASH_COLORS.teal))
-      ];
+        boostEggLineDataset(dataset('Breaking Stock', rebaseWholesale(breakingStock.slice(startIdx), slicedDates, baseMonth), DASH_COLORS.sky)),
+        boostEggLineDataset(dataset(undergradeLabel, rebaseWholesale(undergradeSeries.slice(startIdx), slicedDates, baseMonth), DASH_COLORS.teal))
+      ].filter(hasPrices);
       var ctx = document.getElementById('wholesaleChart');
       if (!ctx) return;
       destroyChart('wholesaleChart');
@@ -1455,16 +1459,15 @@ async function bootEggDashboard() {
         const dates = wDates;
         const cagedRolling = rollingAverage(D.egg_index.series.Caged || [], 5);
         const breakingStock = D.egg_index.series['Breaking Stock'] || [];
-        const undergrades = D.egg_index.series.Undergrades || [];
         const { start, end } = getRangeSlice(dates, range);
         renderEggLineChart(
           'wholesaleChart',
           dates.slice(start, end),
           [
             dataset('Wholesale Price', cagedRolling.slice(start, end), DASH_COLORS.orange),
-            dataset('Breaking Stock', breakingStock.slice(start, end), DASH_COLORS.lightBlue),
-            dataset('Undergrades', undergrades.slice(start, end), DASH_COLORS.teal)
-          ],
+            dataset('Breaking Stock', breakingStock.slice(start, end), DASH_COLORS.sky),
+            dataset(undergradeLabel, undergradeSeries.slice(start, end), DASH_COLORS.teal)
+          ].filter(hasPrices),
           '¢ / dozen'
         );
       }
@@ -1637,6 +1640,7 @@ async function bootEggDashboard() {
               order: 10
             }),
             dataset(`${fmtLongDateLabel(D.feed_index.base_date)} = 100`, baseMarkerValues.slice(start, end), DASH_COLORS.gold, {
+              isMarker: true,
               showLine: false,
               borderWidth: 0,
               pointStyle: 'rectRot',

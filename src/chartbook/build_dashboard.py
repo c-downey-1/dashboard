@@ -753,25 +753,26 @@ def build_retail_chicken_prices(conn):
 
 
 def build_retail_feature(conn, slug_id):
-    """Retail feature rate for national region.
+    """Retail feature rate for national region, as a percentage.
 
-    MARS changed format around 2024-09-02: values switched from whole-number
-    percentages (e.g. 17.1 = 17.1%) to decimals (e.g. 0.109 = 10.9%).
-    Normalize everything to percentage (0-100 scale).
+    USDA switched from percentages (17.1 = 17.1%) to decimals (0.109 = 10.9%)
+    for good on 2024-09-02, and for two reports in fall 2023. A small national
+    figure can't tell them apart: USDA reported a true 0.5% in March 2023, when
+    eggs were scarce. A report is in decimals when no region is above 1.
     """
     rows = conn.execute("""
-        SELECT report_date, feature_rate
-        FROM retail_metrics
+        SELECT report_date, feature_rate,
+               (SELECT MAX(r.feature_rate) FROM retail_metrics r
+                WHERE r.slug_id = m.slug_id AND r.report_date = m.report_date) AS highest
+        FROM retail_metrics m
         WHERE slug_id = ? AND region IN ('National', 'NATIONAL')
           AND feature_rate IS NOT NULL
         ORDER BY report_date
     """, (slug_id,)).fetchall()
 
     dates, rates = [], []
-    for dt, rate in rows:
-        # Values <= 1.0 are decimal format → multiply by 100
-        # Values > 1.0 are already percentage format
-        if rate <= 1.0:
+    for dt, rate, highest in rows:
+        if highest <= 1:
             rate = round(rate * 100, 2)
         dates.append(dt)
         rates.append(rate)
@@ -1758,6 +1759,7 @@ def build_html(data):
     for asset_name in (
         "split-dashboard.css",
         "dashboard-common.js",
+        "chart-tools.js",
         "egg-dashboard.js",
         "broiler-dashboard.js",
     ):

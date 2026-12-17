@@ -345,6 +345,26 @@ function buildDateTickPlan(labels, maxTicks = 6) {
   return { mode, indices: finalIndices };
 }
 
+/* Drop date labels evenly until the rest fit side by side, keeping Januaries. */
+function thinDateTicks(plan, labels, chart) {
+  const { mode, indices } = plan;
+  if (indices.length < 3) return indices;
+  const ctx = chart.ctx;
+  ctx.save();
+  ctx.font = `${isMobileWidth() ? 10 : 13}px Lexend, sans-serif`;
+  const labelWidth = Math.max(...indices.map(index => ctx.measureText(formatAxisDateLabel(labels[index], mode)).width));
+  ctx.restore();
+  const plotWidth = chart.width - (chart.options.scales.y2 ? 175 : 75);
+  const pixelsPerPoint = plotWidth / Math.max(1, labels.length - 1);
+  const january = indices.findIndex(index => parseAxisDate(labels[index]).month === 1);
+  const anchor = mode === 'yearly' || january === -1 ? indices.length - 1 : january;
+  for (let stride = 1; stride < indices.length; stride += 1) {
+    const kept = indices.filter((_, i) => (i - anchor) % stride === 0);
+    if (kept.every((index, i) => i === 0 || (index - kept[i - 1]) * pixelsPerPoint >= labelWidth + 8)) return kept;
+  }
+  return [indices[anchor]];
+}
+
 function formatAxisDateLabel(label, mode) {
   const parsed = parseAxisDate(label);
   if (!parsed) return typeof label === 'string' && label.includes('-') ? fmtYM(label) : label;
@@ -509,7 +529,7 @@ function baseOptions(yLabel, extra = {}) {
     maintainAspectRatio: true,
     aspectRatio: window.EGG_PDF_MODE ? (extra.aspect || 2.22) : mobileAspectRatio(extra.aspect || 1.7),
     interaction: { mode: 'index', intersect: false },
-    layout: { padding: isMobileWidth() ? { top: 2, right: 2, bottom: 8, left: 2 } : { top: 4, right: 8, bottom: 14, left: 8 } },
+    layout: { padding: isMobileWidth() ? { top: 2, right: 12, bottom: 8, left: 2 } : { top: 4, right: 8, bottom: 14, left: 8 } },
     plugins: {
       legend: {
         display: false,
@@ -567,11 +587,10 @@ function baseOptions(yLabel, extra = {}) {
     scales: {
       x: {
         afterBuildTicks(scale) {
-          const mobileTicks = isMobileWidth() ? Math.min(extra.maxTicks || 12, 4) : (extra.maxTicks || 12);
-          const plan = buildDateTickPlan(scale.getLabels(), mobileTicks);
+          const plan = buildDateTickPlan(scale.getLabels(), extra.maxTicks || 12);
           if (!plan) return;
           scale.$dateTickPlan = plan;
-          scale.ticks = plan.indices.map(index => ({ value: index }));
+          scale.ticks = thinDateTicks(plan, scale.getLabels(), scale.chart).map(index => ({ value: index }));
         },
         ticks: {
           maxTicksLimit: isMobileWidth() ? Math.min(extra.maxTicks || 12, 4) : (extra.maxTicks || 12),
@@ -711,7 +730,7 @@ function insertRangeControls(chartId, options) {
   const safeOptions = options || [];
   host.innerHTML = safeOptions.map(option => {
     const active = chartRanges[chartId] === option ? ' active' : '';
-    return `<button class="range-btn${active}" type="button" data-chart="${chartId}" data-range="${option}">${RANGE_LABELS[option] || option}</button>`;
+    return `<button class="range-btn${active}" type="button" aria-pressed="${!!active}" data-chart="${chartId}" data-range="${option}">${RANGE_LABELS[option] || option}</button>`;
   }).join('');
   host.style.display = safeOptions.length ? '' : 'none';
 }
@@ -759,7 +778,7 @@ function insertModeToggle(chartId, options, defaultMode, onChange) {
   }
   host.innerHTML = options.map(option => {
     const active = defaultMode === option.mode ? ' active' : '';
-    return `<button class="mode-btn${active}" type="button" data-chart="${chartId}" data-mode="${option.mode}">${option.label}</button>`;
+    return `<button class="mode-btn${active}" type="button" aria-pressed="${!!active}" data-chart="${chartId}" data-mode="${option.mode}">${option.label}</button>`;
   }).join('');
 }
 
@@ -775,6 +794,7 @@ document.addEventListener('click', event => {
   if (host) {
     host.querySelectorAll('.mode-btn').forEach(node => {
       node.classList.toggle('active', node.dataset.mode === mode);
+      node.setAttribute('aria-pressed', String(node.dataset.mode === mode));
     });
   }
   handler.onChange(mode);
