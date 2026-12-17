@@ -180,7 +180,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   </div>
 </div>
 <script src="assets/dashboard-common.js?v=20261021a"></script>
-<script src="assets/egg-dashboard.js?v=20261216a"></script>
+<script src="assets/egg-dashboard.js?v=20261216b"></script>
 </body>
 </html>
 """
