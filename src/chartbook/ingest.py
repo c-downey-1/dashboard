@@ -11,6 +11,7 @@ Usage:
     python ingest.py --backfill-hpai              # HPAI flock detections
     python ingest.py --backfill-cage-free-composition  # AMS monthly cage-free PDF
     python ingest.py --backfill-ers-trade         # ERS monthly chicken/egg trade totals
+    python ingest.py --backfill-hatching-exports  # Census hatching-egg exports by country
     python ingest.py --backfill-cme-feed          # CME-derived daily layer feed seed
     python ingest.py --update                     # Incremental (all APIs)
     python ingest.py --update --mars-only         # Incremental MARS
@@ -25,10 +26,13 @@ import os
 from datetime import date, timedelta
 
 from . import db
+from . import fetch_errors
+from . import layer_feed
 from . import parsers
 from .clients import bls_client
 from .clients import broiler_hatchery_client
 from .clients import cage_free_report_client
+from .clients import census_trade_client
 from .clients import ers_trade_client
 from .clients import fred_client
 from .clients import google_sheets_client
@@ -502,29 +506,65 @@ def ingest_ers_trade_totals(conn):
     return count
 
 
+def ingest_hatching_egg_exports(conn, full=False):
+    """Store Census hatching-egg exports, re-reading the last two years for revisions."""
+    empty = conn.execute("SELECT 1 FROM census_hatching_egg_exports LIMIT 1").fetchone() is None
+    start = census_trade_client.FIRST_MONTH if full or empty else f"{date.today().year - 2}-01"
+    rows = census_trade_client.fetch_hatching_egg_exports(start)
+    if not rows:
+        return 0
+    # A revision can drop a country from a month, so replace the window whole.
+    conn.execute("DELETE FROM census_hatching_egg_exports WHERE report_month >= ?", (start,))
+    count = db.upsert_rows(conn, "census_hatching_egg_exports", rows)
+    months = [r["report_month"] for r in rows]
+    db.log_fetch(conn, "census_trade", min(months), max(months), count, data_item="hatching_eggs")
+    print(f"  Census hatching-egg exports: {count:,} rows through {max(months)}")
+    return count
+
+
+def store_layer_feed(conn, rows):
+    """Upsert feed rows, then recompute costs for every stored date.
+
+    Google Finance sometimes drops a past trading day from the sheet. Those dates
+    stay in the table, so they must be recomputed too or they keep old costs.
+    """
+    count = db.upsert_rows(conn, "cme_feed_daily", rows)
+    prices = {
+        trade_date: (corn, soymeal)
+        for trade_date, corn, soymeal in conn.execute("""
+            SELECT trade_date, corn_per_ton, soymeal_per_ton
+            FROM cme_feed_daily
+            WHERE corn_per_ton IS NOT NULL AND soymeal_per_ton IS NOT NULL
+        """)
+    }
+    conn.executemany("""
+        UPDATE cme_feed_daily
+        SET calcium_per_ton = :calcium_per_ton, other_per_ton = :other_per_ton,
+            ration_cost = :ration_cost, layer_feed_index = :layer_feed_index
+        WHERE trade_date = :trade_date
+    """, layer_feed.build_rows(prices, None, None))
+    conn.commit()
+    return count
+
+
 def load_cme_feed_seed(conn):
     """Load the reconstructed daily CME-derived layer feed history."""
     if not LAYER_FEED_SEED.exists():
         print("  WARNING: layer feed seed file missing, skipping CME feed seed load")
         return 0
 
-    rows = []
+    # Only prices come from the seed; costs are always computed from them.
     with LAYER_FEED_SEED.open(newline="") as handle:
-        reader = csv.DictReader(handle)
-        for record in reader:
-            rows.append({
-                "trade_date": record["trade_date"],
-                "corn_per_ton": float(record["corn_per_ton"]) if record.get("corn_per_ton") else None,
-                "soymeal_per_ton": float(record["soymeal_per_ton"]) if record.get("soymeal_per_ton") else None,
-                "calcium_per_ton": float(record["calcium_per_ton"]) if record.get("calcium_per_ton") else None,
-                "other_per_ton": float(record["other_per_ton"]) if record.get("other_per_ton") else None,
-                "ration_cost": float(record["ration_cost"]) if record.get("ration_cost") else None,
-                "layer_feed_index": float(record["layer_feed_index"]) if record.get("layer_feed_index") else None,
-                "source_type": record.get("source_type") or "layerfeed_workbook_seed",
-                "source_note": record.get("source_note") or None,
-            })
+        prices = {
+            record["trade_date"]: (float(record["corn_per_ton"]), float(record["soymeal_per_ton"]))
+            for record in csv.DictReader(handle)
+            if record.get("corn_per_ton") and record.get("soymeal_per_ton")
+        }
+    rows = layer_feed.build_rows(
+        prices, "layerfeed_workbook_seed", "Corn and soybean meal prices from LayerFeed.xlsx"
+    )
 
-    count = db.upsert_rows(conn, "cme_feed_daily", rows)
+    count = store_layer_feed(conn, rows)
     if rows:
         db.log_fetch(
             conn,
@@ -549,13 +589,15 @@ def ingest_cme_feed(conn, gid=0):
         rows = google_sheets_client.parse_layer_feed_rows(csv_rows, "public_google_sheet")
     except Exception as exc:
         print(f"  Public Google Sheet fetch failed, falling back to seed: {exc}")
+        fetch_errors.record(f"Feed price sheet: {exc}")
         return load_cme_feed_seed(conn)
 
     if not rows:
         print("  Public Google Sheet returned no usable feed rows, falling back to seed")
+        fetch_errors.record("Feed price sheet returned no usable rows")
         return load_cme_feed_seed(conn)
 
-    count = db.upsert_rows(conn, "cme_feed_daily", rows)
+    count = store_layer_feed(conn, rows)
     db.log_fetch(
         conn,
         "cme_feed",
@@ -798,6 +840,7 @@ def backfill_hpai(conn):
     csv_rows = hpai_client.load_hpai_dashboard_csv()
     if not csv_rows:
         # Fall back to manual Tableau crosstab at repo root
+        fetch_errors.record("HPAI dashboard data file missing or unreadable")
         csv_rows = hpai_client.load_local_csv(paths.REPO_ROOT)
     if not csv_rows:
         # Last resort: live APHIS Tableau endpoint (rounds flock counts)
@@ -916,6 +959,8 @@ def main():
                     help="Load seeded history and fetch the current AMS cage-free flock composition PDF")
     ap.add_argument("--backfill-ers-trade", action="store_true",
                     help="Fetch ERS monthly chicken and egg trade totals from the workbook")
+    ap.add_argument("--backfill-hatching-exports", action="store_true",
+                    help="Fetch Census hatching-egg exports by country (2012 onward)")
     ap.add_argument("--backfill-cme-feed", action="store_true",
                     help="Load daily CME-derived layer feed history from the public Google Sheet")
     ap.add_argument("--update", action="store_true",
@@ -967,6 +1012,9 @@ def main():
         if args.backfill_ers_trade:
             backfill_ers_trade(conn)
 
+        if args.backfill_hatching_exports:
+            ingest_hatching_egg_exports(conn, full=True)
+
         if args.backfill_cme_feed:
             backfill_cme_feed(conn)
 
@@ -997,6 +1045,7 @@ def main():
                 update_cage_free_composition(conn)
             if run_ers_trade:
                 update_ers_trade(conn)
+                ingest_hatching_egg_exports(conn)
             if run_cme_feed:
                 update_cme_feed(conn)
 
@@ -1005,6 +1054,7 @@ def main():
                        args.backfill_hpai, args.backfill_broiler_hatchability,
                        args.backfill_cage_free_composition,
                        args.backfill_ers_trade,
+                       args.backfill_hatching_exports,
                        args.backfill_cme_feed,
                        args.update, args.status]
         if not any(all_actions):

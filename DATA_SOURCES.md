@@ -73,9 +73,13 @@ Built by `build_input_indices()` in `build_dashboard.py`. Fertilizer has two sou
 |--------|-------|-----------|-------------------|
 | Google Sheets (manual + CME delayed quotes) | `cme_feed_daily` | Daily | **Layer Feed Index** |
 
-The Layer Feed Index chart reads from `cme_feed_daily` which contains a reconstructed daily ration cost:
-- 67% corn, 22% soybean meal, 8% calcium, 3% other
-- Indexed to 100 on 2026-01-01
+The Layer Feed Index chart reads from `cme_feed_daily` which contains an estimated delivered feed cost in $ per short ton, computed in `src/chartbook/layer_feed.py`:
+- 67% corn, 22% soybean meal, 8% calcium, 3% other (Egg Industry Center ration)
+- `(0.67 × corn + 0.22 × soybean meal + calcium + other) × 1.025 + milling + freight`
+- Calcium and other are EIC's annual costs per ton of **finished feed** (2026: $5.25 and $16.80), so they are not multiplied by 8% and 3% again. Before December 16, 2026 the code did that, which understated ingredient cost by about $21/ton.
+- EIC updates its assumptions each year. Add the new year to `EIC_ASSUMPTIONS`; until then the latest year carries forward. Dates before 2025 use the 2025 costs.
+- Corn and soybean meal are nearby CME futures, not regional cash prices. Expect values near EIC's Midwest figure and below its 5-region average.
+- Indexed to 100 on the first trading day of 2026 (January 2)
 - Built by `build_feed_index()` in `build_dashboard.py`
 
 ---
@@ -108,8 +112,17 @@ Scoring uses `rubric.md` to score USDA Daily National Shell Egg Index commentary
 | Source | Table | Frequency | Dashboard Chart(s) |
 |--------|-------|-----------|-------------------|
 | AMS Cage-Free Report (PDF) | `cage_free_composition` | Monthly | Cage-Free Composition |
-| ERS Trade Data | `ers_trade` | Monthly | ERS Egg/Chicken Trade |
+| ERS Trade Data | `ers_trade_totals`, `ers_trade_country` | Monthly | ERS Egg/Chicken Trade |
+| Census trade API, HS 0407.11 (`CENSUS_API_KEY`) | `census_hatching_egg_exports` | Monthly, 2012 on | Egg Exports (hatching-egg switch) |
 | Broiler Hatchability (seed CSV) | `broiler_hatchability` | Seed only | Broiler Hatchability |
+
+**Hatching eggs in trade data**: ERS shell-egg *exports* add together table eggs (HS 0407.21), preserved eggs (0407.90) and fertilized hatching eggs (0407.11). ERS shell-egg *imports* leave hatching eggs out. The exports chart therefore subtracts the Census hatching-egg figure and shows it separately; the result matches the Egg Industry Center's "table eggs in the shell".
+
+---
+
+## Daily Update
+
+`update_chartbook.sh` refreshes everything at 2:30 PM Pacific and publishes `docs/data.json`. See `deploy/README.md`.
 
 ---
 

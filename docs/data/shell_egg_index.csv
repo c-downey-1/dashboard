@@ -9136,3 +9136,279 @@ report_date,environment,class,color,egg_type,origin,destination,freight,wtd_avg_
 2026-11-30,Free-Range,1,Brown,Gradeable Nest Run,National,National,FOB,87.0,780,87.0,155.0,Cents Per Dozen,30-Dozen Cases
 2026-11-30,USDA Organic,Medium,Brown,Graded Loose,National,National,FOB,97.0,1680,97.0,,Cents Per Dozen,30-Dozen Cases
 2026-11-30,USDA Organic Free-Range,Large,Brown,Graded Loose,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,57.0,780,57.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,1,Brown,Gradeable Nest Run,National,National,FOB,63.0,3900,63.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,136.65,5304,140.9,260.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,104.67,1440,111.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Extra Large,Brown,Graded Loose,California,California,Delivered,139.0,390,,,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Extra Large,Brown,Graded Loose,National,National,FOB,,,,196.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,145.0,360,,,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Large,White,Graded Loose,California,California,Delivered,137.94,9690,139.8,,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Large,White,Graded Loose,National,National,FOB,111.48,2400,109.47,233.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,122.43,678,100.0,204.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,,,115.0,190.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,77.84,1056,77.84,161.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Cage-Free,Medium,White,Graded Loose,National,National,FOB,70.0,150,80.0,145.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Caged,1,White,Gradeable Nest Run,National,National,FOB,105.71,5460,93.6,189.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Caged,Extra Large,White,Graded Loose,National,National,FOB,105.89,31230,117.28,178.71,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,143.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Caged,Large,White,Graded Loose,National,National,FOB,146.65,38658,147.61,224.64,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Caged,Medium,White,Graded Loose,National,National,FOB,40.08,4296,40.0,120.63,Cents Per Dozen,30-Dozen Cases
+2026-12-01,Free-Range,1,Brown,Gradeable Nest Run,National,National,FOB,,,87.0,155.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-01,USDA Organic,Medium,Brown,Graded Loose,National,National,FOB,97.0,1680,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-01,USDA Organic Free-Range,Large,Brown,Graded Loose,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,57.0,780,57.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,1,Brown,Gradeable Nest Run,National,National,FOB,,,63.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,129.56,6444,136.65,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,104.67,1440,104.67,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Extra Large,Brown,Graded Loose,California,California,Delivered,127.0,780,139.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Extra Large,Brown,Graded Loose,National,National,FOB,,,,196.0,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,83.0,538,,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,145.0,360,145.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Large,White,Graded Loose,California,California,Delivered,131.12,9330,137.94,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Large,White,Graded Loose,National,National,FOB,112.67,1620,111.48,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,139.0,390,122.43,204.0,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,80.0,840,,190.0,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,71.81,996,77.84,,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Cage-Free,Medium,White,Graded Loose,National,National,FOB,70.0,150,70.0,125.0,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Caged,1,White,Gradeable Nest Run,National,National,FOB,110.5,6240,105.71,185.43,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Caged,Extra Large,White,Graded Loose,National,National,FOB,93.57,35130,105.89,167.57,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,143.0,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Caged,Large,White,Graded Loose,National,National,FOB,141.13,25020,146.65,198.49,Cents Per Dozen,30-Dozen Cases
+2026-12-02,Caged,Medium,White,Graded Loose,National,National,FOB,47.95,7836,40.08,99.5,Cents Per Dozen,30-Dozen Cases
+2026-12-02,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-02,USDA Organic,Medium,Brown,Graded Loose,National,National,FOB,97.0,1680,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,57.0,780,57.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,122.53,9564,129.56,,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,104.67,1440,104.67,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Extra Large,Brown,Graded Loose,California,California,Delivered,127.0,780,127.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Extra Large,Brown,Graded Loose,National,National,FOB,,,,196.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,83.0,538,83.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,145.0,360,145.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Large,White,Graded Loose,California,California,Delivered,126.81,10950,131.12,250.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Large,White,Graded Loose,National,National,FOB,102.2,2460,112.67,155.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,139.0,390,139.0,174.22,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,80.0,840,80.0,190.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,71.81,996,71.81,168.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Cage-Free,Medium,White,Graded Loose,National,National,FOB,70.0,150,70.0,125.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Caged,1,White,Gradeable Nest Run,National,National,FOB,110.55,8580,110.5,192.67,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Caged,Extra Large,White,Graded Loose,National,National,FOB,91.86,41190,93.57,166.49,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,143.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Caged,Large,White,Graded Loose,National,National,FOB,127.07,35982,141.13,198.74,Cents Per Dozen,30-Dozen Cases
+2026-12-03,Caged,Medium,White,Graded Loose,National,National,FOB,47.95,7836,47.95,99.1,Cents Per Dozen,30-Dozen Cases
+2026-12-03,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-03,USDA Organic,Medium,Brown,Graded Loose,National,National,FOB,97.0,1680,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,60.0,1440,57.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,117.54,7830,122.53,,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,105.57,1680,104.67,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Extra Large,Brown,Graded Loose,California,California,Delivered,127.0,780,127.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Extra Large,Brown,Graded Loose,National,National,FOB,,,,196.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,83.0,538,83.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,145.0,360,145.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Large,White,Graded Loose,California,California,Delivered,111.57,5700,126.81,250.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Large,White,Graded Loose,National,National,FOB,98.71,3060,102.2,155.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,117.0,1170,139.0,178.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,80.0,840,80.0,190.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,71.81,996,71.81,168.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Cage-Free,Medium,White,Graded Loose,National,National,FOB,70.0,150,70.0,125.52,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Caged,1,White,Gradeable Nest Run,National,National,FOB,108.47,13260,110.55,190.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Caged,Extra Large,White,Graded Loose,National,National,FOB,91.3,45060,91.86,165.81,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,143.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Caged,Large,White,Graded Loose,National,National,FOB,122.69,45618,127.07,191.41,Cents Per Dozen,30-Dozen Cases
+2026-12-04,Caged,Medium,White,Graded Loose,National,National,FOB,50.12,6156,47.95,106.85,Cents Per Dozen,30-Dozen Cases
+2026-12-04,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-04,USDA Organic,Medium,Brown,Graded Loose,National,National,FOB,,,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,60.0,1440,60.0,138.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,115.43,8190,117.54,,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,101.27,2460,105.57,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Extra Large,Brown,Graded Loose,California,California,Delivered,127.0,780,127.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Extra Large,Brown,Graded Loose,National,National,FOB,,,,196.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,83.0,538,83.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,145.0,360,145.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Large,White,Graded Loose,California,California,Delivered,108.39,4500,111.57,250.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Large,White,Graded Loose,National,National,FOB,98.97,3840,98.71,155.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,117.0,1170,117.0,171.85,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,80.0,840,80.0,190.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,70.0,936,71.81,168.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Cage-Free,Medium,White,Graded Loose,National,National,FOB,70.0,150,70.0,125.52,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Caged,1,White,Gradeable Nest Run,National,National,FOB,108.31,12480,108.47,172.95,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Caged,Extra Large,White,Graded Loose,National,National,FOB,91.16,45840,91.3,163.33,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Caged,Extra Large,Brown,Graded Loose,National,National,FOB,88.0,420,,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,143.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Caged,Large,White,Graded Loose,National,National,FOB,108.39,41754,122.69,187.19,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Caged,Large,Brown,Graded Loose,National,National,FOB,78.0,360,,162.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,Caged,Medium,White,Graded Loose,National,National,FOB,53.74,9642,50.12,104.39,Cents Per Dozen,30-Dozen Cases
+2026-12-07,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-07,USDA Organic Free-Range,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,60.0,1440,60.0,138.0,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,1,Brown,Gradeable Nest Run,National,National,FOB,,,,140.0,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,113.58,7410,115.43,205.0,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,99.97,2040,101.27,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Extra Large,Brown,Graded Loose,California,California,Delivered,115.0,390,127.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,83.0,538,83.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,142.0,420,145.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Large,White,Graded Loose,California,California,Delivered,106.28,3690,108.39,209.27,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Large,White,Graded Loose,National,National,FOB,91.06,2610,98.97,155.0,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,106.0,780,117.0,172.64,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,80.0,840,80.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,70.0,936,70.0,147.97,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Cage-Free,Medium,White,Graded Loose,National,National,FOB,65.0,180,70.0,125.52,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Caged,1,White,Gradeable Nest Run,National,National,FOB,107.85,10140,108.31,168.85,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Caged,Extra Large,White,Graded Loose,National,National,FOB,90.34,38820,91.16,163.14,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Caged,Extra Large,Brown,Graded Loose,National,National,FOB,88.0,420,88.0,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,143.0,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Caged,Large,White,Graded Loose,National,National,FOB,101.64,44682,108.39,188.1,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Caged,Large,Brown,Graded Loose,National,National,FOB,78.0,360,78.0,157.2,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Caged,Medium,White,Graded Loose,National,National,FOB,58.81,7026,53.74,104.76,Cents Per Dozen,30-Dozen Cases
+2026-12-08,Free-Range,Large,Brown,Graded Loose,California,California,Delivered,97.0,1560,,,Cents Per Dozen,30-Dozen Cases
+2026-12-08,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,244.5,Cents Per Dozen,30-Dozen Cases
+2026-12-08,USDA Organic Free-Range,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,60.0,1440,60.0,138.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,1,Brown,Gradeable Nest Run,National,National,FOB,,,,140.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,108.27,10140,113.58,201.44,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,96.66,2820,99.97,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Extra Large,Brown,Graded Loose,California,California,Delivered,,,115.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,,,83.0,118.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,142.0,420,142.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Large,White,Graded Loose,California,California,Delivered,98.12,4980,106.28,179.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Large,White,Graded Loose,National,National,FOB,91.06,2610,91.06,155.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,106.0,780,106.0,172.64,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,,,80.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,72.36,1776,70.0,124.91,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Medium,White,Graded Loose,National,National,FOB,65.0,180,65.0,117.58,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Cage-Free,Medium,Brown,Graded Loose,National,National,FOB,45.0,720,,,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Caged,1,White,Gradeable Nest Run,National,National,FOB,107.27,8580,107.85,147.63,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Caged,Extra Large,White,Graded Loose,National,National,FOB,94.62,37260,90.34,162.58,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Caged,Extra Large,Brown,Graded Loose,National,National,FOB,88.0,420,88.0,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,143.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Caged,Large,White,Graded Loose,National,National,FOB,102.88,51402,101.64,188.05,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Caged,Large,Brown,Graded Loose,National,National,FOB,78.0,360,78.0,157.2,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Caged,Medium,White,Graded Loose,National,National,FOB,54.01,12048,58.81,105.22,Cents Per Dozen,30-Dozen Cases
+2026-12-09,Free-Range,Large,Brown,Graded Loose,California,California,Delivered,97.0,1560,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-09,USDA Organic,1,Brown,Graded Loose,National,National,FOB,,,,210.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,244.5,Cents Per Dozen,30-Dozen Cases
+2026-12-09,USDA Organic,Large,Brown,Graded Loose,California,California,Delivered,180.0,780,,,Cents Per Dozen,30-Dozen Cases
+2026-12-09,USDA Organic Free-Range,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-09,USDA Organic Free-Range,Large,Brown,Graded Loose,California,California,Delivered,205.0,780,,,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,60.0,1440,60.0,138.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,1,Brown,Gradeable Nest Run,National,National,FOB,,,,140.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,108.5,7200,108.27,193.18,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,96.66,2820,96.66,,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,,,,118.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,142.0,420,142.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Large,White,Graded Loose,California,California,Delivered,97.58,3960,98.12,179.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Large,White,Graded Loose,National,National,FOB,95.36,1770,91.06,,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,106.0,780,106.0,193.35,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,72.36,1776,72.36,123.94,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Medium,White,Graded Loose,National,National,FOB,65.0,180,65.0,108.66,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Cage-Free,Medium,Brown,Graded Loose,National,National,FOB,45.0,720,45.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Caged,1,White,Gradeable Nest Run,National,National,FOB,105.43,5460,107.27,137.71,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Caged,Extra Large,White,Graded Loose,National,National,FOB,94.16,35100,94.62,149.98,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Caged,Extra Large,Brown,Graded Loose,National,National,FOB,88.0,420,88.0,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,113.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Caged,Large,White,Graded Loose,National,National,FOB,104.0,39126,102.88,176.95,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Caged,Large,Brown,Graded Loose,National,National,FOB,78.0,360,78.0,137.79,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Caged,Medium,White,Graded Loose,National,National,FOB,54.01,12048,54.01,99.25,Cents Per Dozen,30-Dozen Cases
+2026-12-10,Free-Range,Large,Brown,Graded Loose,California,California,Delivered,97.0,1560,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-10,USDA Organic,1,Brown,Graded Loose,National,National,FOB,,,,210.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,214.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,USDA Organic,Large,Brown,Graded Loose,California,California,Delivered,180.0,780,180.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-10,USDA Organic Free-Range,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-10,USDA Organic Free-Range,Large,Brown,Graded Loose,California,California,Delivered,205.0,780,205.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,,,60.0,125.6,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,1,Brown,Gradeable Nest Run,National,National,FOB,,,,140.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,108.5,7200,108.5,178.56,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,91.18,2040,96.66,,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,,,,118.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,142.0,420,142.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Large,White,Graded Loose,California,California,Delivered,97.58,3960,97.58,179.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Large,White,Graded Loose,National,National,FOB,98.39,930,95.36,141.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,75.0,1560,106.0,190.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,73.44,1620,,,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,72.36,1776,72.36,119.27,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Medium,White,Graded Loose,National,National,FOB,65.0,180,65.0,102.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Cage-Free,Medium,Brown,Graded Loose,National,National,FOB,45.0,720,45.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Caged,1,White,Gradeable Nest Run,National,National,FOB,108.75,3120,105.43,123.2,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Caged,Extra Large,White,Graded Loose,National,National,FOB,93.02,33420,94.16,143.14,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Caged,Extra Large,Brown,Graded Loose,National,National,FOB,88.0,420,88.0,170.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,113.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Caged,Large,White,Graded Loose,National,National,FOB,102.52,33474,104.0,145.22,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Caged,Large,Brown,Graded Loose,National,National,FOB,78.0,360,78.0,137.79,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Caged,Medium,White,Graded Loose,National,National,FOB,54.01,12048,54.01,94.73,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Free-Range,Large,Brown,Graded Loose,California,California,Delivered,97.0,1560,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-11,Pasture-Raised,Large,Brown,Graded Loose,National,National,FOB,,,,158.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,USDA Organic,1,Brown,Graded Loose,National,National,FOB,,,,210.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,214.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,USDA Organic,Large,Brown,Graded Loose,California,California,Delivered,180.0,780,180.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-11,USDA Organic Free-Range,1,Brown,Gradeable Nest Run,National,National,FOB,,,,275.0,Cents Per Dozen,30-Dozen Cases
+2026-12-11,USDA Organic Free-Range,Large,Brown,Graded Loose,California,California,Delivered,205.0,780,205.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,,,,107.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,1,Brown,Gradeable Nest Run,National,National,FOB,,,,140.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,105.81,5640,108.5,178.56,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,87.59,1920,91.18,,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,,,,118.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,142.0,420,142.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Large,White,Graded Loose,California,California,Delivered,97.58,3960,97.58,179.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Large,White,Graded Loose,National,National,FOB,77.92,780,98.39,141.5,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,75.0,1560,75.0,143.87,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,73.44,1620,73.44,,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,72.36,1776,72.36,117.76,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Medium,White,Graded Loose,National,National,FOB,66.36,330,65.0,101.87,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Cage-Free,Medium,Brown,Graded Loose,National,National,FOB,45.0,720,45.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Caged,1,White,Gradeable Nest Run,National,National,FOB,108.0,2340,108.75,161.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Caged,Extra Large,White,Graded Loose,National,National,FOB,90.48,31260,93.02,137.85,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Caged,Extra Large,Brown,Graded Loose,National,National,FOB,,,88.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,83.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Caged,Large,White,Graded Loose,National,National,FOB,100.45,25200,102.52,129.33,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Caged,Large,Brown,Graded Loose,National,National,FOB,,,78.0,126.9,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Caged,Medium,White,Graded Loose,National,National,FOB,49.9,10338,54.01,93.14,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Free-Range,Large,Brown,Graded Loose,California,California,Delivered,97.0,1560,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-14,Pasture-Raised,Large,Brown,Graded Loose,National,National,FOB,,,,158.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,USDA Organic,1,Brown,Graded Loose,National,National,FOB,,,,210.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,USDA Organic,1,Brown,Gradeable Nest Run,National,National,FOB,,,,214.0,Cents Per Dozen,30-Dozen Cases
+2026-12-14,USDA Organic,Large,Brown,Graded Loose,California,California,Delivered,180.0,780,180.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-14,USDA Organic Free-Range,Large,Brown,Graded Loose,California,California,Delivered,205.0,780,205.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,,,,107.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,102.89,4860,105.81,163.57,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,79.89,3720,87.59,,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Jumbo,White,Graded Loose,National,National,FOB,,,,118.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Jumbo,Brown,Graded Loose,California,California,Delivered,,,142.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Large,White,Graded Loose,California,California,Delivered,97.58,3960,97.58,188.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Large,White,Graded Loose,National,National,FOB,75.05,630,77.92,141.5,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,75.0,1560,75.0,135.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,73.44,1620,73.44,,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,72.36,1776,72.36,113.34,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Medium,White,Graded Loose,National,National,FOB,68.0,150,66.36,100.35,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Cage-Free,Medium,Brown,Graded Loose,National,National,FOB,45.0,720,45.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Caged,1,White,Gradeable Nest Run,National,National,FOB,107.0,1560,108.0,161.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Caged,Extra Large,White,Graded Loose,National,National,FOB,86.15,30510,90.48,127.01,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,83.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Caged,Large,White,Graded Loose,National,National,FOB,101.37,18132,100.45,118.86,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Caged,Large,Brown,Graded Loose,National,National,FOB,,,,117.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Caged,Medium,White,Graded Loose,National,National,FOB,52.0,13038,49.9,78.72,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Free-Range,Large,Brown,Graded Loose,California,California,Delivered,,,97.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-15,Pasture-Raised,Large,Brown,Graded Loose,National,National,FOB,,,,158.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,USDA Organic,1,Brown,Graded Loose,National,National,FOB,,,,210.0,Cents Per Dozen,30-Dozen Cases
+2026-12-15,USDA Organic,Large,Brown,Graded Loose,California,California,Delivered,180.0,780,180.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-15,USDA Organic Free-Range,Large,Brown,Graded Loose,California,California,Delivered,205.0,780,205.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,1,White,Gradeable Nest Run,National,National,FOB,30.0,1560,,100.4,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Extra Large,White,Graded Loose,California,California,Delivered,104.47,960,102.89,158.33,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Extra Large,White,Graded Loose,National,National,FOB,77.73,2940,79.89,,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Extra Large,Brown,Graded Loose,National,National,FOB,,,,88.0,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Large,White,Graded Loose,California,California,Delivered,105.0,600,97.58,121.0,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Large,White,Graded Loose,National,National,FOB,75.05,630,75.05,141.5,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Large,Brown,Graded Loose,California,California,Delivered,75.0,1560,75.0,135.0,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Large,Brown,Graded Loose,National,National,FOB,73.44,1620,73.44,78.0,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Medium,White,Graded Loose,California,California,Delivered,,,72.36,101.89,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Medium,White,Graded Loose,National,National,FOB,68.0,150,68.0,98.37,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Cage-Free,Medium,Brown,Graded Loose,National,National,FOB,,,45.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Caged,1,White,Gradeable Nest Run,National,National,FOB,107.0,1560,107.0,146.0,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Caged,Extra Large,White,Graded Loose,National,National,FOB,75.17,29400,85.55,113.29,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Caged,Jumbo,White,Graded Loose,National,National,FOB,,,,83.0,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Caged,Large,White,Graded Loose,National,National,FOB,84.04,17058,100.74,110.25,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Caged,Large,Brown,Graded Loose,National,National,FOB,,,,99.0,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Caged,Medium,White,Graded Loose,National,National,FOB,40.74,7092,52.0,74.19,Cents Per Dozen,30-Dozen Cases
+2026-12-16,Pasture-Raised,Large,Brown,Graded Loose,National,National,FOB,,,,158.0,Cents Per Dozen,30-Dozen Cases
+2026-12-16,USDA Organic,Large,Brown,Graded Loose,California,California,Delivered,,,180.0,,Cents Per Dozen,30-Dozen Cases
+2026-12-16,USDA Organic Free-Range,Large,Brown,Graded Loose,California,California,Delivered,,,205.0,,Cents Per Dozen,30-Dozen Cases

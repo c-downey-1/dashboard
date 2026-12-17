@@ -797,6 +797,8 @@ a{color:inherit}
 .eu-penetration-toggle input:checked + i:after{background:#F6851F;transform:translateX(14px);}
 .eu-penetration-toggle input:focus-visible + i{outline:2px solid #F6851F;outline-offset:2px;}
 
+.chart-switch{flex:0 0 auto;align-self:center;white-space:nowrap;}
+
 .card-source{
   margin-top:2px;
   color:#708391;
@@ -961,6 +963,7 @@ a{color:inherit}
   .chart-legend{width:100%;justify-content:flex-start}
   .chart-legend-list{justify-content:flex-start}
   .mode-controls{margin-left:0;padding-left:0;border-left:none}
+  .chart-switch{align-self:flex-start}
   .hero{padding:30px 22px 24px}
   .hero h1{max-width:none;font-size:clamp(2.1rem,11vw,3.1rem)}
   .section,.overview-band{padding:26px 0}

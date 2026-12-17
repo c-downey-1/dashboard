@@ -16,6 +16,7 @@ import shutil
 from datetime import date, datetime, timedelta
 
 from . import db
+from . import layer_feed
 from .hpai_categories import ALL_POULTRY_PRODUCTION_TYPES
 from .broiler_data import build_broiler
 from .hpai_categories import COMMERCIAL_LAYER_TYPES
@@ -560,22 +561,49 @@ def _ers_egg_export_by_country(conn, dates):
             candidates.append(name)
     candidate_set = set(candidates)
 
-    countries = {name: [combined[name].get(d) for d in dates] for name in candidates}
+    def split(by_name):
+        """Candidate series by name, plus everyone else summed."""
+        named = {n: [by_name.get(n, {}).get(d) for d in dates] for n in candidates}
+        rest = []
+        for d in dates:
+            values = [m[d] for n, m in by_name.items() if n not in candidate_set and m.get(d) is not None]
+            rest.append(sum(values) if values else None)
+        return named, rest
 
-    other = []
-    for d in dates:
-        running = 0.0
-        seen = False
-        for name, months in combined.items():
-            if name in candidate_set:
-                continue
-            val = months.get(d)
-            if val is not None:
-                running += val
-                seen = True
-        other.append(running if seen else None)
+    countries, other = split(combined)
 
-    return {"dates": dates, "countries": countries, "other": other}
+    # Hatching eggs by partner, under ERS's names (both sources use Census codes).
+    ers_names = dict(conn.execute("SELECT geography_code, geography_name FROM ers_trade_country"))
+    hatching = {}
+    for month, code, name, value in conn.execute("""
+        SELECT report_month, geography_code, geography_name, value
+        FROM census_hatching_egg_exports WHERE geography_code != '-'
+    """):
+        months = hatching.setdefault(ers_names.get(code, name), {})
+        months[month] = months.get(month, 0.0) + (value or 0.0)
+    hatching_countries, hatching_other = split(hatching)
+
+    return {
+        "dates": dates, "countries": countries, "other": other,
+        "hatching_countries": hatching_countries, "hatching_other": hatching_other,
+    }
+
+
+def _split_hatching_exports(conn, dates, shell_egg):
+    """Split ERS shell-egg exports into table and hatching eggs.
+
+    ERS counts hatching eggs (Census 0407.11) as shell eggs; Census gives that part.
+    Both series are None for months Census does not split (before 2012).
+    """
+    by_month = dict(conn.execute(
+        "SELECT report_month, value FROM census_hatching_egg_exports WHERE geography_code = '-'"
+    ))
+    hatching = [by_month.get(d) for d in dates]
+    table = [
+        max(shell - hatch, 0.0) if shell is not None and hatch is not None else None
+        for shell, hatch in zip(shell_egg, hatching)
+    ]
+    return table, hatching
 
 
 def build_ers_trade_egg(conn):
@@ -583,7 +611,10 @@ def build_ers_trade_egg(conn):
     data = _ers_trade_series(conn, "egg", ["total", "shell_egg", "egg_product"])
     data["unit_total"] = "1,000 dozen (shell-egg equivalent)"
     data["unit_shell_egg"] = "1,000 dozen"
-    data["export_by_country"] = _ers_egg_export_by_country(conn, data.get("dates", []))
+    dates = data["dates"]
+    data["export_table_egg"], data["export_hatching_egg"] = _split_hatching_exports(
+        conn, dates, data.get("export_shell_egg", []))
+    data["export_by_country"] = _ers_egg_export_by_country(conn, dates)
     return data
 
 
@@ -1382,12 +1413,7 @@ def build_feed_index(conn):
             "index": [((r[1] / base_ration) * 100.0) if base_ration else None for r in rows],
             "base_date": base_date,
             "source": source_row[0] if source_row else "cme_feed_daily",
-            "composition": {
-                "corn": 0.67,
-                "soymeal": 0.22,
-                "calcium": 0.08,
-                "other": 0.03,
-            },
+            "composition": dict(layer_feed.RATION),
         }
 
     try:

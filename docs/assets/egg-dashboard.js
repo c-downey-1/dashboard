@@ -61,7 +61,7 @@ function setChartSources() {
     dieselChart: 'Chart: Innovate Animal Ag • Sources: <a href="https://www.cmegroup.com/market-data/browse-data/delayed-quotes.html" target="_blank" rel="noreferrer">CME Group delayed quotes</a> · <a href="https://fred.stlouisfed.org/series/GASDESW" target="_blank" rel="noreferrer">FRED GASDESW</a> · <a href="https://fred.stlouisfed.org/series/PCU322219322219" target="_blank" rel="noreferrer">FRED PCU322219322219</a> · <a href="https://fred.stlouisfed.org/series/APU000072610" target="_blank" rel="noreferrer">FRED APU000072610</a> · <a href="https://mymarketnews.ams.usda.gov/viewReport/3195" target="_blank" rel="noreferrer">USDA AMS Illinois Production Cost Report</a> (ammonia, urea; from Apr 2024) · <a href="https://fred.stlouisfed.org/series/WPU0652" target="_blank" rel="noreferrer">FRED WPU0652</a> (fertilizer PPI, shown for index dates before Apr 2024)',
     regionalEggChart: 'Chart: Innovate Animal Ag • Source: <a href="https://mymarketnews.ams.usda.gov/viewReport/2848" target="_blank" rel="noreferrer">USDA AMS Weekly Combined Regional Shell Egg Report</a>',
     eggImportsTradeChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.ers.usda.gov/data-products/livestock-and-meat-international-trade-data" target="_blank" rel="noreferrer">USDA ERS Livestock and Meat International Trade Data</a>',
-    eggExportsTradeChart: 'Chart: Innovate Animal Ag • Source: <a href="https://www.ers.usda.gov/data-products/livestock-and-meat-international-trade-data" target="_blank" rel="noreferrer">USDA ERS Livestock and Meat International Trade Data</a>',
+    eggExportsTradeChart: 'Chart: Innovate Animal Ag • Sources: <a href="https://www.ers.usda.gov/data-products/livestock-and-meat-international-trade-data" target="_blank" rel="noreferrer">USDA ERS Livestock and Meat International Trade Data</a> · <a href="https://usatrade.census.gov/" target="_blank" rel="noreferrer">U.S. Census Bureau</a> (hatching eggs, HS 0407.11)',
     euPenetrationChart: 'Chart: Innovate Animal Ag • Source: <a href="https://innovateanimalag.org/market-penetration-forecast" target="_blank" rel="noreferrer">2026 In-Ovo Sexing Market Penetration Report</a> &bull; Backyard flocks (&lt;350 hens) are excluded from EU harmonized reporting'
   };
 
@@ -518,7 +518,7 @@ async function bootEggDashboard() {
       const soyPct = comp.soymeal != null ? Math.round(comp.soymeal * 100) : 22;
       const calciumPct = comp.calcium != null ? Math.round(comp.calcium * 100) : 8;
       const otherPct = comp.other != null ? Math.round(comp.other * 100) : 3;
-      feedSub.textContent = `${cornPct}% corn, ${soyPct}% soybean meal, ${calciumPct}% calcium, ${otherPct}% other`;
+      feedSub.textContent = `Estimated delivered cost: ${cornPct}% corn, ${soyPct}% soybean meal, ${calciumPct}% calcium, ${otherPct}% other, plus milling and freight`;
     }
   }
   setText('kpiEggPrice', D.kpi.egg_index_price != null ? `${fmtNum(D.kpi.egg_index_price, 2)}¢` : '—');
@@ -1894,17 +1894,45 @@ async function bootEggDashboard() {
     const hasExportCountryBreakdown = exportCountryNames.length > 0;
     const EXPORT_COUNTRY_COLORS = ['#013046', '#1F9EBC', '#F6851F', '#FDB714', '#8FCAE6'];
     const EXPORT_OTHER_COLOR = '#C7CDD1';
+    const EXPORT_HATCHING_COLOR = '#FDB714';
+    const exportTableEgg = D.ers_trade_egg.export_table_egg || [];
+    const exportHatchingEgg = D.ers_trade_egg.export_hatching_egg || [];
+    // Census splits out hatching eggs from 2012 on; earlier months cannot be separated.
+    const firstHatchingSplit = exportHatchingEgg.findIndex(v => v != null);
     let eggExportViewMode = 'product';
+    let includeHatchingEggs = false;
+
+    // Exports for one partner, with or without its hatching eggs.
+    function exportPartnerSeries(total, hatching) {
+      if (includeHatchingEggs) return total;
+      return total.map((v, i) => (v == null ? null : Math.max(0, v - ((hatching && hatching[i]) || 0))));
+    }
 
     function renderEggExports(range) {
       const dates = D.ers_trade_egg.dates;
-      const { start, end } = getRangeSlice(dates, range);
+      const slice = getRangeSlice(dates, range);
+      const end = slice.end;
+      const start = includeHatchingEggs ? slice.start : Math.max(slice.start, firstHatchingSplit);
+
+      const exportSub = document.querySelector('#exportsWrap .sub');
+      if (exportSub) {
+        exportSub.textContent = includeHatchingEggs
+          ? 'Table eggs, egg products and fertilized hatching eggs'
+          : 'Table eggs and egg products, excluding hatching eggs';
+      }
 
       if (eggExportViewMode === 'country' && hasExportCountryBreakdown) {
+        const hatchingByCountry = exportCountryData.hatching_countries || {};
+        const partnerSeries = {};
+        exportCountryNames.forEach(name => {
+          partnerSeries[name] = exportPartnerSeries(exportCountryData.countries[name], hatchingByCountry[name]);
+        });
+        const longTail = exportPartnerSeries(exportCountryData.other || [], exportCountryData.hatching_other);
+
         // Rank candidate partners by combined exports over the visible range,
         // keep the top 5, and fold every other partner into "Other".
         const ranked = exportCountryNames.map(name => {
-          const series = exportCountryData.countries[name];
+          const series = partnerSeries[name];
           let total = 0;
           for (let i = start; i < end; i++) {
             const v = series[i];
@@ -1917,12 +1945,12 @@ async function bootEggDashboard() {
         const topSet = new Set(topNames);
 
         const otherSeries = dates.map((_, i) => {
-          const baseOther = exportCountryData.other ? exportCountryData.other[i] : null;
+          const baseOther = longTail[i];
           let sum = baseOther != null ? baseOther : 0;
           let seen = baseOther != null;
           exportCountryNames.forEach(name => {
             if (topSet.has(name)) return;
-            const v = exportCountryData.countries[name][i];
+            const v = partnerSeries[name][i];
             if (v != null) { sum += v; seen = true; }
           });
           return seen ? sum : null;
@@ -1930,7 +1958,7 @@ async function bootEggDashboard() {
 
         const datasets = topNames.map((name, idx) => {
           const color = EXPORT_COUNTRY_COLORS[idx % EXPORT_COUNTRY_COLORS.length];
-          return dataset(name, exportCountryData.countries[name].slice(start, end), color, {
+          return dataset(name, partnerSeries[name].slice(start, end), color, {
             backgroundColor: color,
             borderWidth: 1
           });
@@ -1944,22 +1972,22 @@ async function bootEggDashboard() {
         return;
       }
 
-      renderBarChart(
-        'eggExportsTradeChart',
-        dates.slice(start, end),
-        [
-          dataset('Shell-egg exports', D.ers_trade_egg.export_shell_egg.slice(start, end), DASH_COLORS.navy, {
-            backgroundColor: '#013046',
-            borderWidth: 1
-          }),
-          dataset('Egg product exports', D.ers_trade_egg.export_egg_product.slice(start, end), DASH_COLORS.sky, {
-            backgroundColor: DASH_COLORS.sky,
-            borderWidth: 1
-          })
-        ],
-        '1,000 dozen',
-        { stacked: true }
-      );
+      const bar = (label, series, color) => dataset(label, series.slice(start, end), color, {
+        backgroundColor: color,
+        borderWidth: 1
+      });
+      const datasets = [
+        bar('Table-egg exports', exportTableEgg, '#013046'),
+        bar('Egg product exports', D.ers_trade_egg.export_egg_product, DASH_COLORS.sky)
+      ];
+      if (includeHatchingEggs) {
+        datasets.push(bar('Hatching-egg exports', exportHatchingEgg, EXPORT_HATCHING_COLOR));
+        if (start < firstHatchingSplit) {
+          const unsplit = D.ers_trade_egg.export_shell_egg.map((v, i) => (exportHatchingEgg[i] == null ? v : null));
+          datasets.unshift(bar('Shell eggs, not split before 2012', unsplit, EXPORT_OTHER_COLOR));
+        }
+      }
+      renderBarChart('eggExportsTradeChart', dates.slice(start, end), datasets, '1,000 dozen', { stacked: true });
     }
 
     registerRangeControl({
@@ -1982,6 +2010,19 @@ async function bootEggDashboard() {
           renderEggExports(chartRanges['eggExportsTradeChart'] || '3y');
         }
       );
+    }
+
+    const exportToolbar = document.querySelector('.chart-toolbar[data-chart="eggExportsTradeChart"]');
+    if (exportToolbar && firstHatchingSplit >= 0) {
+      const label = document.createElement('label');
+      label.className = 'eu-penetration-toggle chart-switch';
+      label.innerHTML = '<span>Include hatching eggs</span><input type="checkbox"><i aria-hidden="true"></i>';
+      label.querySelector('input').addEventListener('change', event => {
+        includeHatchingEggs = event.target.checked;
+        renderEggExports(chartRanges['eggExportsTradeChart'] || '3y');
+      });
+      const modes = exportToolbar.querySelector('.mode-controls') || exportToolbar.querySelector('.range-controls');
+      modes.insertAdjacentElement('afterend', label);
     }
   } else {
     showPlaceholder('importsWrap', 'ERS egg trade totals are not loaded in this environment yet. Run the ERS trade ingest and this chart will populate.');

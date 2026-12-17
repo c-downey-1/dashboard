@@ -349,6 +349,18 @@ TABLES = {
         )
     """,
 
+    "census_hatching_egg_exports": """
+        CREATE TABLE IF NOT EXISTS census_hatching_egg_exports (
+            report_month        TEXT NOT NULL,
+            geography_code      TEXT NOT NULL,
+            geography_name      TEXT NOT NULL,
+            value               REAL,
+            unit                TEXT NOT NULL,
+            fetched_at          TEXT DEFAULT (datetime('now')),
+            PRIMARY KEY (report_month, geography_code)
+        )
+    """,
+
     "cme_feed_daily": """
         CREATE TABLE IF NOT EXISTS cme_feed_daily (
             trade_date          TEXT PRIMARY KEY,

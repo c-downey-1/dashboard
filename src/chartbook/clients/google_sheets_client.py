@@ -10,6 +10,8 @@ import re
 import subprocess
 from datetime import datetime
 
+from .. import layer_feed
+
 
 SHEET_ID_RE = re.compile(r"/spreadsheets/d/([a-zA-Z0-9-_]+)")
 DATE_FORMATS = ("%m/%d/%Y %H:%M:%S", "%m/%d/%Y %H:%M")
@@ -89,42 +91,8 @@ def parse_layer_feed_rows(csv_rows, source_url):
             if soy_close is not None:
                 soy_by_date[soy_date.date().isoformat()] = soy_close
 
-    common_dates = sorted(set(corn_by_date) & set(soy_by_date))
-    if not common_dates:
-        return []
-
-    calcium_per_ton = 5.1
-    other_per_ton = 16.35
-    weights = {
-        "corn": 0.67,
-        "soymeal": 0.22,
-        "calcium": 0.08,
-        "other": 0.03,
+    prices = {
+        trade_date: (corn_by_date[trade_date], soy_by_date[trade_date])
+        for trade_date in set(corn_by_date) & set(soy_by_date)
     }
-
-    ration_by_date = {}
-    for trade_date in common_dates:
-        ration_by_date[trade_date] = (
-            corn_by_date[trade_date] * weights["corn"]
-            + soy_by_date[trade_date] * weights["soymeal"]
-            + calcium_per_ton * weights["calcium"]
-            + other_per_ton * weights["other"]
-        )
-
-    base_date = "2024-01-02" if "2024-01-02" in ration_by_date else common_dates[0]
-    base_ration = ration_by_date[base_date]
-
-    rows = []
-    for trade_date in common_dates:
-        rows.append({
-            "trade_date": trade_date,
-            "corn_per_ton": corn_by_date[trade_date],
-            "soymeal_per_ton": soy_by_date[trade_date],
-            "calcium_per_ton": calcium_per_ton,
-            "other_per_ton": other_per_ton,
-            "ration_cost": ration_by_date[trade_date],
-            "layer_feed_index": (ration_by_date[trade_date] / base_ration * 100.0) if base_ration else None,
-            "source_type": "public_google_sheet",
-            "source_note": source_url,
-        })
-    return rows
+    return layer_feed.build_rows(prices, "public_google_sheet", source_url)

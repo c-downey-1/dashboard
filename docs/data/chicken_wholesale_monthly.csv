@@ -901,3 +901,22 @@ report_date,item,low_price,high_price,wtd_avg_price,volume,wtd_avg_price_prev,vo
 2026-10-01,Thighs - Bone-in,62.0,96.0,82.94,23,75.03,27,7.91,Cents Per Lb,Pounds
 2026-10-01,WOG,88.0,145.0,138.62,7286,138.24,10092,0.38,Cents Per Lb,Pounds
 2026-10-01,Wings - Whole,82.0,135.0,109.62,1805,110.38,2569,-0.76,Cents Per Lb,Pounds
+2026-11-01,ALL Items,75.0,145.0,118.36,26250,117.11,27466,1.25,Cents Per Lb,Pounds
+2026-11-01,All Items,90.0,145.0,138.78,8355,138.83,7676,-0.05,Cents Per Lb,Pounds
+2026-11-01,Backs and Necks Stripped,8.0,13.0,10.25,5977,10.76,6280,-0.51,Cents Per Lb,Pounds
+2026-11-01,Breast - B/S,83.0,140.0,113.7,7374,115.49,6792,-1.79,Cents Per Lb,Pounds
+2026-11-01,Breast - Line Run,80.0,121.0,105.6,467,100.52,428,5.08,Cents Per Lb,Pounds
+2026-11-01,Breast With Ribs,77.0,115.0,110.33,133,111.42,102,-1.09,Cents Per Lb,Pounds
+2026-11-01,Drumsticks,42.0,68.0,57.44,5434,56.11,4169,1.33,Cents Per Lb,Pounds
+2026-11-01,Frames,5.0,10.0,7.94,1817,8.11,3936,-0.17,Cents Per Lb,Pounds
+2026-11-01,Gizzards and Hearts,89.0,94.0,90.45,376,90.2,330,0.25,Cents Per Lb,Pounds
+2026-11-01,Leg quarters - Bulk,45.0,70.0,53.02,5103,53.28,5188,-0.26,Cents Per Lb,Pounds
+2026-11-01,Legs - Bone-in,71.0,83.0,74.6,1894,76.02,2152,-1.42,Cents Per Lb,Pounds
+2026-11-01,Livers,75.0,81.0,79.08,404,79.52,327,-0.44,Cents Per Lb,Pounds
+2026-11-01,"MSC, 15-20% Fat Content",24.0,30.0,27.38,4025,24.78,3440,2.6,Cents Per Lb,Pounds
+2026-11-01,RTC Broiler/Fryer,120.0,145.0,130.31,1948,127.65,2130,2.66,Cents Per Lb,Pounds
+2026-11-01,Tenderloins,90.0,185.0,112.76,3634,112.65,3523,0.11,Cents Per Lb,Pounds
+2026-11-01,Thighs - B/S,135.0,194.0,162.87,2405,171.68,2302,-8.81,Cents Per Lb,Pounds
+2026-11-01,Thighs - Bone-in,65.0,96.0,83.0,23,82.94,23,0.06,Cents Per Lb,Pounds
+2026-11-01,WOG,90.0,145.0,138.42,7674,138.62,7286,-0.2,Cents Per Lb,Pounds
+2026-11-01,Wings - Whole,96.0,132.0,107.07,1906,109.62,1805,-2.55,Cents Per Lb,Pounds

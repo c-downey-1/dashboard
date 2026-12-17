@@ -2847,6 +2847,10 @@ observation_date,series_id,series_label,value
 2026-09-01,WPU0141,PPI: Slaughter Chickens,327.406
 2026-09-01,WPU014102,PPI: Broilers & Meat-Type Chickens,331.962
 2026-09-01,WPU0171,PPI: Chicken Eggs,89.914
+2026-10-01,PPOULTUSDM,Global Price of Poultry ($/kg),165.7414529974
 2026-10-01,WPU0141,PPI: Slaughter Chickens,327.853
 2026-10-01,WPU014102,PPI: Broilers & Meat-Type Chickens,332.415
 2026-10-01,WPU0171,PPI: Chicken Eggs,82.889
+2026-11-01,WPU0141,PPI: Slaughter Chickens,332.066
+2026-11-01,WPU014102,PPI: Broilers & Meat-Type Chickens,336.686
+2026-11-01,WPU0171,PPI: Chicken Eggs,117.562

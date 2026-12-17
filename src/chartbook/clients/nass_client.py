@@ -10,6 +10,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from .. import fetch_errors
+
 NASS_BASE = "https://quickstats.nass.usda.gov/api"
 NASS_KEY = os.environ.get("NASS_API_KEY", "")
 
@@ -63,6 +65,7 @@ def fetch_data_item(short_desc, **filters):
     """
     if not NASS_KEY:
         print("  WARNING: NASS_API_KEY not set, skipping NASS fetch")
+        fetch_errors.record("NASS_API_KEY not set")
         return []
 
     params = {
@@ -93,6 +96,7 @@ def fetch_data_item(short_desc, **filters):
                     print(f"    {yr}: {len(chunk)} records")
             except (HTTPError, URLError, Exception) as e:
                 print(f"    {yr}: WARN: {e}")
+                fetch_errors.record(f"NASS {short_desc} {yr}: {e}")
         return all_data
 
     print(f"  [NASS] {short_desc}: {count} records ...", end=" ", flush=True)
@@ -103,6 +107,7 @@ def fetch_data_item(short_desc, **filters):
         return data
     except (HTTPError, URLError, Exception) as e:
         print(f"WARN: {e}")
+        fetch_errors.record(f"NASS {short_desc}: {e}")
         return []
 
 
@@ -113,6 +118,7 @@ def fetch_commodity(commodity_desc, stat_category=None, **filters):
     """
     if not NASS_KEY:
         print("  WARNING: NASS_API_KEY not set, skipping NASS fetch")
+        fetch_errors.record("NASS_API_KEY not set")
         return []
 
     params = {
@@ -145,6 +151,7 @@ def fetch_commodity(commodity_desc, stat_category=None, **filters):
                     print(f"    {yr}: {len(chunk)} records")
             except (HTTPError, URLError, Exception) as e:
                 print(f"    {yr}: WARN: {e}")
+                fetch_errors.record(f"NASS {commodity_desc} {yr}: {e}")
         return all_data
 
     print(f"  [NASS] {commodity_desc}/{stat_category}: {count} records ...",
@@ -156,4 +163,5 @@ def fetch_commodity(commodity_desc, stat_category=None, **filters):
         return data
     except (HTTPError, URLError, Exception) as e:
         print(f"WARN: {e}")
+        fetch_errors.record(f"NASS {commodity_desc}: {e}")
         return []

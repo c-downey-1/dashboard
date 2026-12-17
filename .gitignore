@@ -13,3 +13,8 @@ venv/
 .mypy_cache/
 .pdf_pages/
 reports/
+
+# Daily update job state
+.daily_update.lock
+.run_status.json
+.alert_state.json

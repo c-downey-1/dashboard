@@ -23,12 +23,12 @@ confirmation_date,state,county,flock_type,species,flock_size
 2022-03-05,South Dakota,Charles Mix,Commercial Turkey Meat Bird,,44100
 2022-03-06,Iowa,Buena Vista,Commercial Turkey Meat Bird,,49800
 2022-03-08,Delaware,New Castle,Commercial Table Egg Pullets,,243900
-2022-03-08,Maryland,Queen Anne's,Commercial Broiler Production,,139300
+2022-03-08,Maryland,Queen Anne'S,Commercial Broiler Production,,139300
 2022-03-08,Missouri,Jasper,Commercial Turkey Meat Bird,,25000
 2022-03-09,Missouri,Lawrence,Commercial Turkey Breeder Replacement Hens,,37800
 2022-03-10,Iowa,Taylor,Commercial Table Egg Layer,,915900
 2022-03-10,Maryland,Cecil,Commercial Table Egg Layer,,663400
-2022-03-11,Illinois,Mclean,WOAH Non-Poultry,,40
+2022-03-11,Illinois,McLean,WOAH Non-Poultry,,40
 2022-03-11,Kansas,Franklin,WOAH Poultry,,260
 2022-03-12,Maine,Lincoln,WOAH Non-Poultry,,100
 2022-03-12,South Dakota,Charles Mix,Commercial Turkey Meat Bird,,37500
@@ -75,7 +75,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2022-03-26,South Dakota,Bon Homme,WOAH Non-Poultry,,230
 2022-03-27,South Dakota,Clark,Commercial Turkey Meat Bird,,43100
 2022-03-27,South Dakota,Hutchinson,Commercial Turkey Meat Bird,,39200
-2022-03-27,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,43900
+2022-03-27,South Dakota,McPherson,Commercial Turkey Meat Bird,,43900
 2022-03-28,Iowa,Guthrie,Commercial Table Egg Layer,,1460000
 2022-03-28,Iowa,Hamilton,Commercial Turkey Meat Bird,,25800
 2022-03-29,Maine,Knox,WOAH Non-Poultry,,40
@@ -100,7 +100,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2022-03-31,Minnesota,Morrison,Commercial Turkey Meat Bird,,52600
 2022-03-31,Minnesota,Stearns,WOAH Non-Poultry,,150
 2022-03-31,North Dakota,Dickey,WOAH Poultry,,30
-2022-03-31,South Dakota,Mcpherson,Commercial Turkey Breeder Hens,,26000
+2022-03-31,South Dakota,McPherson,Commercial Turkey Breeder Hens,,26000
 2022-04-01,Missouri,Jasper,Commercial Turkey Meat Bird,,35300
 2022-04-01,North Dakota,Dickey,Commercial Turkey Meat Bird,,60700
 2022-04-01,South Dakota,Charles Mix,Commercial Turkey Meat Bird,,81500
@@ -126,7 +126,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2022-04-04,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,,20400
 2022-04-04,Minnesota,Morrison,Commercial Turkey Meat Bird,,32400
 2022-04-04,North Dakota,Lamoure,Commercial Turkey Meat Bird,,50900
-2022-04-04,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,61000
+2022-04-04,South Dakota,McPherson,Commercial Turkey Meat Bird,,61000
 2022-04-05,Iowa,Hardin,Commercial Turkey Meat Bird,,46000
 2022-04-05,Maine,Waldo,WOAH Non-Poultry,,50
 2022-04-05,Minnesota,Big Stone,Commercial Turkey Meat Bird,,49500
@@ -150,7 +150,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2022-04-06,New York,Fulton,WOAH Non-Poultry,,4
 2022-04-06,North Carolina,Wayne,Commercial Broiler Production,,216000
 2022-04-06,North Carolina,Wayne,Commercial Broiler Production,,65600
-2022-04-06,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,45900
+2022-04-06,South Dakota,McPherson,Commercial Turkey Meat Bird,,45900
 2022-04-06,Wyoming,Park,WOAH Non-Poultry,,100
 2022-04-07,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,,20800
 2022-04-07,Montana,Cascade,WOAH Poultry,,22000
@@ -180,7 +180,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2022-04-12,North Carolina,Wayne,Commercial Broiler Production,,89700
 2022-04-12,North Dakota,Sheridan,WOAH Non-Poultry,,30
 2022-04-12,Wisconsin,Barron,Commercial Turkey Meat Bird,,46500
-2022-04-13,Kansas,Mcpherson,Commercial Turkey Breeder Hens,,6900
+2022-04-13,Kansas,McPherson,Commercial Turkey Breeder Hens,,6900
 2022-04-13,Michigan,Menominee,WOAH Poultry,,350
 2022-04-13,Minnesota,Benton,WOAH Non-Poultry,,7
 2022-04-13,Minnesota,Blue Earth,Commercial Turkey Meat Bird,,22700
@@ -359,7 +359,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2022-06-01,Georgia,Toombs,WOAH Non-Poultry,,490
 2022-06-02,Pennsylvania,Berks,Commercial Duck Meat Bird,,30100
 2022-06-02,Washington,Snohomish,WOAH Non-Poultry,,30
-2022-06-06,North Dakota,Mchenry,WOAH Poultry,,30
+2022-06-06,North Dakota,McHenry,WOAH Poultry,,30
 2022-06-07,Colorado,Weld,Commercial Table Egg Layer,,1936800
 2022-06-07,Indiana,Allen,WOAH Poultry,,110
 2022-06-07,Washington,King,WOAH Poultry,,50
@@ -471,7 +471,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2022-09-23,New Hampshire,Merrimack,WOAH Poultry,,250
 2022-09-24,Delaware,Kent,WOAH Non-Poultry,,10
 2022-09-24,Delaware,Kent,WOAH Non-Poultry,,30
-2022-09-24,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,56900
+2022-09-24,South Dakota,McPherson,Commercial Turkey Meat Bird,,56900
 2022-09-24,Texas,Dallas,WOAH Non-Poultry,,60
 2022-09-27,Minnesota,Goodhue,WOAH Non-Poultry,,80
 2022-09-27,North Dakota,Ransom,Commercial Turkey Meat Bird,,69100
@@ -775,7 +775,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-02-24,Pennsylvania,Chester,WOAH Poultry,,3400
 2023-02-24,Pennsylvania,Lancaster,WOAH Poultry,,4000
 2023-02-27,Pennsylvania,Lancaster,WOAH Poultry,,4400
-2023-02-28,Florida,Miami-dade,Live Bird Market,,510
+2023-02-28,Florida,Miami-Dade,Live Bird Market,,510
 2023-03-03,Nevada,Douglas,WOAH Non-Poultry,,20
 2023-03-03,Pennsylvania,Chester,WOAH Poultry,,5200
 2023-03-04,Pennsylvania,Chester,WOAH Poultry,,6900
@@ -853,7 +853,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-10-16,Oklahoma,Carter,WOAH Non-Poultry,,80
 2023-10-17,Minnesota,Becker,Commercial Turkey Breeder Toms,,2700
 2023-10-17,South Dakota,Faulk,Commercial Turkey Meat Bird,,49700
-2023-10-17,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,65000
+2023-10-17,South Dakota,McPherson,Commercial Turkey Meat Bird,,65000
 2023-10-17,Washington,King,WOAH Non-Poultry,,10
 2023-10-18,Minnesota,Blue Earth,Commercial Turkey Meat Bird,,11500
 2023-10-18,Minnesota,Redwood,Commercial Turkey Meat Bird,,8900
@@ -889,7 +889,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-11-03,Iowa,Clay,WOAH Poultry,,7700
 2023-11-03,Iowa,Clay,WOAH Poultry,,8300
 2023-11-03,Minnesota,Wright,Commercial Table Egg Layer,,940000
-2023-11-03,South Dakota,Mcpherson,Commercial Turkey Breeder Hens,,26800
+2023-11-03,South Dakota,McPherson,Commercial Turkey Breeder Hens,,26800
 2023-11-06,Iowa,Clay,WOAH Poultry,,1700
 2023-11-06,Iowa,Hamilton,Commercial Breeder (Multiple Bird Species),,15000
 2023-11-06,Missouri,Benton,Commercial Broiler Breeder,,16600
@@ -903,11 +903,11 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-11-09,Minnesota,Steele,Commercial Turkey Meat Bird,,46900
 2023-11-09,Montana,Sweet Grass,WOAH Non-Poultry,,3
 2023-11-09,Montana,Wheatland,WOAH Poultry,,4500
-2023-11-09,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,58400
+2023-11-09,South Dakota,McPherson,Commercial Turkey Meat Bird,,58400
 2023-11-09,South Dakota,Roberts,Commercial Turkey Meat Bird,,51200
 2023-11-13,Colorado,Montrose,WOAH Non-Poultry,,50
 2023-11-13,Idaho,Bonneville,WOAH Non-Poultry,,50
-2023-11-13,North Dakota,Mcintosh,WOAH Non-Poultry,,50
+2023-11-13,North Dakota,McIntosh,WOAH Non-Poultry,,50
 2023-11-14,Iowa,Cerro Gordo,WOAH Non-Poultry,,80
 2023-11-14,Iowa,Jones,WOAH Non-Poultry,,20
 2023-11-14,Iowa,Kossuth,WOAH Poultry,,13000
@@ -921,7 +921,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-11-14,Texas,Ellis,WOAH Non-Poultry,,50
 2023-11-15,Michigan,Cass,WOAH Non-Poultry,,20
 2023-11-15,North Dakota,Lamoure,Commercial Turkey Meat Bird,,25100
-2023-11-15,North Dakota,Mcintosh,WOAH Poultry,,100
+2023-11-15,North Dakota,McIntosh,WOAH Poultry,,100
 2023-11-15,South Dakota,Edmunds,Commercial Turkey Breeder Replacement Hens,,24500
 2023-11-16,Florida,Duval,WOAH Non-Poultry,,50
 2023-11-16,Iowa,Benton,WOAH Non-Poultry,,90
@@ -964,7 +964,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-11-28,Nebraska,Colfax,WOAH Non-Poultry,,20
 2023-11-28,North Dakota,Dickey,Commercial Turkey Meat Bird,,60300
 2023-11-28,North Dakota,Emmons,WOAH Non-Poultry,,60
-2023-11-28,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,61800
+2023-11-28,South Dakota,McPherson,Commercial Turkey Meat Bird,,61800
 2023-11-28,South Dakota,Yankton,Commercial Turkey Meat Bird,,49000
 2023-11-28,Washington,Pierce,WOAH Non-Poultry,,540
 2023-11-28,Wisconsin,Trempealeau,Commercial Turkey Meat Bird,,23500
@@ -987,7 +987,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-12-01,Ohio,Darke,Commercial Turkey Meat Bird,,33000
 2023-12-04,Arkansas,Johnson,Commercial Broiler Production,,109000
 2023-12-04,Kansas,Pottawatomie,WOAH Non-Poultry,,30
-2023-12-04,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,40800
+2023-12-04,South Dakota,McPherson,Commercial Turkey Meat Bird,,40800
 2023-12-04,Wisconsin,Barron,Commercial Turkey Meat Bird,,113800
 2023-12-05,California,Stanislaus,Commercial Broiler Production,,254400
 2023-12-05,California,Stanislaus,Commercial Broiler Production,,239900
@@ -1020,7 +1020,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-12-13,California,Merced,Commercial Broiler Production,,183100
 2023-12-13,California,San Joaquin,Commercial Duck Breeder,,6000
 2023-12-13,Colorado,Weld,WOAH Non-Poultry,,30
-2023-12-13,Kansas,Mcpherson,WOAH Poultry,,20000
+2023-12-13,Kansas,McPherson,WOAH Poultry,,20000
 2023-12-13,Kansas,Rice,Commercial Table Egg Layer,,700000
 2023-12-14,Arkansas,Scott,WOAH Non-Poultry,,180
 2023-12-14,Ohio,Darke,Commercial Table Egg Layer,,522300
@@ -1034,7 +1034,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-12-19,California,Lassen,WOAH Non-Poultry,,90
 2023-12-19,California,Sonoma,Commercial Duck Meat Bird,,3600
 2023-12-19,Kansas,Barton,WOAH Non-Poultry,,70
-2023-12-19,Kansas,Mcpherson,WOAH Poultry,,20000
+2023-12-19,Kansas,McPherson,WOAH Poultry,,20000
 2023-12-19,Kansas,Rice,Commercial Table Egg Layer,,800000
 2023-12-19,Michigan,Muskegon,Commercial Turkey Meat Bird,,47900
 2023-12-19,Washington,King,WOAH Poultry,,90
@@ -1056,7 +1056,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2023-12-28,California,Sonoma,Commercial Table Egg Layer,,37300
 2023-12-28,Missouri,Audrain,WOAH Poultry,,330
 2023-12-28,Montana,Missoula,WOAH Non-Poultry,,6
-2023-12-29,North Dakota,Mcintosh,WOAH Non-Poultry,,110
+2023-12-29,North Dakota,McIntosh,WOAH Non-Poultry,,110
 2023-12-29,Texas,Carson,WOAH Non-Poultry,,30
 2023-12-30,South Dakota,Edmunds,Commercial Upland Gamebird Producer,,1400
 2024-01-03,California,Merced,Commercial Table Egg Layer,,764300
@@ -1089,7 +1089,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2024-02-06,Nebraska,Gage,Commercial Broiler Production,,102000
 2024-02-06,Pennsylvania,Wayne,WOAH Non-Poultry,,360
 2024-02-08,Colorado,Delta,Commercial Broiler Breeder,,66500
-2024-02-08,Florida,Miami-dade,Live Bird Market,,1500
+2024-02-08,Florida,Miami-Dade,Live Bird Market,,1500
 2024-02-08,Idaho,Owyhee,WOAH Non-Poultry,,9
 2024-02-09,North Carolina,Lenoir,Commercial Turkey Meat Bird,,32400
 2024-02-12,Idaho,Twin Falls,WOAH Non-Poultry,,20
@@ -1121,7 +1121,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2024-04-10,Kansas,Grant,WOAH Poultry,,17700
 2024-04-11,Minnesota,Meeker,Commercial Turkey Meat Bird,,68500
 2024-04-12,New Mexico,Roosevelt,Commercial Breeder (Multiple Bird Species),,61500
-2024-04-15,Florida,Miami-dade,Live Bird Market,,90
+2024-04-15,Florida,Miami-Dade,Live Bird Market,,90
 2024-04-15,New Mexico,Roosevelt,Commercial Breeder (Multiple Bird Species),,15900
 2024-04-16,Michigan,Ionia,Commercial Table Egg Layer,,2422700
 2024-04-17,Michigan,Newaygo,Commercial Turkey Meat Bird,,67200
@@ -1166,17 +1166,17 @@ confirmation_date,state,county,flock_type,species,flock_size
 2024-07-11,Idaho,Twin Falls,WOAH Non-Poultry,,30
 2024-07-16,Colorado,Weld,Commercial Table Egg Layer,,1313800
 2024-07-19,Colorado,Weld,Commercial Table Egg Pullets,,300800
-2024-07-19,Florida,Miami-dade,Live Bird Market,,390
-2024-07-19,Florida,Miami-dade,Live Bird Market,,80
-2024-07-19,Florida,Miami-dade,Live Bird Market,,320
+2024-07-19,Florida,Miami-Dade,Live Bird Market,,390
+2024-07-19,Florida,Miami-Dade,Live Bird Market,,80
+2024-07-19,Florida,Miami-Dade,Live Bird Market,,320
 2024-07-24,Florida,Hendry,WOAH Non-Poultry,,5
-2024-08-05,Florida,Miami-dade,WOAH Poultry,,5400
+2024-08-05,Florida,Miami-Dade,WOAH Poultry,,5400
 2024-08-20,Florida,Hillsborough,Live Bird Market,,880
 2024-09-18,California,Merced,Commercial Turkey Meat Bird,,64800
 2024-09-18,Florida,Orange,Live Bird Market,,2500
 2024-09-27,Idaho,Lincoln,WOAH Poultry,,700
 2024-10-03,Idaho,Canyon,WOAH Poultry,,100
-2024-10-07,Florida,Miami-dade,Live Bird Sales  (non-slaughter),,70
+2024-10-07,Florida,Miami-Dade,Live Bird Sales  (non-slaughter),,70
 2024-10-15,Utah,Cache,Commercial Table Egg Layer,,1852900
 2024-10-15,Washington,Franklin,Commercial Table Egg Layer,,839700
 2024-10-16,California,Tulare,Commercial Broiler Production,,786600
@@ -1238,7 +1238,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2024-11-21,Utah,Piute,Commercial Turkey Meat Bird,,35500
 2024-11-21,Utah,Salt Lake,WOAH Non-Poultry,,30
 2024-11-22,California,Merced,Commercial Table Egg Pullets,,538600
-2024-11-22,North Dakota,Mchenry,WOAH Poultry,,80
+2024-11-22,North Dakota,McHenry,WOAH Poultry,,80
 2024-11-25,Minnesota,Meeker,Commercial Turkey Meat Bird,,30500
 2024-11-26,Alaska,Matanuska Susitna,WOAH Non-Poultry,,70
 2024-11-27,Minnesota,Meeker,Commercial Turkey Meat Bird,,24700
@@ -1257,7 +1257,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2024-12-03,California,Fresno,Commercial Broiler Production,,237100
 2024-12-03,Kansas,Douglas,WOAH Non-Poultry,,100
 2024-12-03,Oklahoma,Adair,Commercial Broiler Breeder,,63700
-2024-12-03,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,78200
+2024-12-03,South Dakota,McPherson,Commercial Turkey Meat Bird,,78200
 2024-12-03,South Dakota,Spink,Commercial Turkey Meat Bird,,41400
 2024-12-03,Utah,Utah,WOAH Non-Poultry,,30
 2024-12-04,California,Riverside,WOAH Non-Poultry,,70
@@ -1313,7 +1313,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2024-12-17,Idaho,Lemhi,WOAH Non-Poultry,,20
 2024-12-17,Idaho,Lemhi,WOAH Non-Poultry,,150
 2024-12-17,Iowa,Monona,WOAH Non-Poultry,,30
-2024-12-17,Iowa,O'brien,Commercial Table Egg Layer,,351400
+2024-12-17,Iowa,O'Brien,Commercial Table Egg Layer,,351400
 2024-12-17,Iowa,Sioux,Commercial Table Egg Layer,,428600
 2024-12-17,Iowa,Worth,Commercial Turkey Meat Bird,,19500
 2024-12-17,Nebraska,Lancaster,WOAH Poultry,,290
@@ -1420,7 +1420,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-01-15,Ohio,Mercer,Commercial Turkey Meat Bird,,10400
 2025-01-16,California,Riverside,Commercial Table Egg Pullets,,208200
 2025-01-16,Indiana,Jay,Commercial Table Egg Layer,,353300
-2025-01-16,Maryland,Queen Anne's,Commercial Broiler Production,,146900
+2025-01-16,Maryland,Queen Anne'S,Commercial Broiler Production,,146900
 2025-01-16,Michigan,Wayne,WOAH Non-Poultry,,120
 2025-01-16,Minnesota,Dakota,Commercial Turkey Meat Bird,,79900
 2025-01-16,Ohio,Mercer,Commercial Table Egg Layer,,1432000
@@ -1454,7 +1454,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-01-24,Indiana,Allen,WOAH Poultry,,26100
 2025-01-24,Massachusetts,Plymouth,WOAH Non-Poultry,,30
 2025-01-24,Minnesota,Wadena,Commercial Turkey Meat Bird,,296300
-2025-01-24,Missouri,Mcdonald,Primary Broiler Breeder Pedigree Farm,,650
+2025-01-24,Missouri,McDonald,Primary Broiler Breeder Pedigree Farm,,650
 2025-01-24,Missouri,Newton,Commercial Table Egg Layer,,1149400
 2025-01-24,Ohio,Darke,Commercial Table Egg Layer,,1818000
 2025-01-24,Ohio,Darke,Commercial Turkey Meat Bird,,22300
@@ -1477,7 +1477,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-01-28,Delaware,Kent,Commercial Broiler Production,,145800
 2025-01-28,Indiana,Jackson,Commercial Table Egg Layer,,2633900
 2025-01-28,Indiana,Shelby,WOAH Non-Poultry,,60
-2025-01-28,Missouri,Mcdonald,Commercial Broiler Breeder,,18300
+2025-01-28,Missouri,McDonald,Commercial Broiler Breeder,,18300
 2025-01-28,Missouri,Newton,Commercial Turkey Meat Bird,,14300
 2025-01-28,North Carolina,Sampson,Commercial Turkey Breeder Hens,,24100
 2025-01-28,Pennsylvania,Lehigh,WOAH Poultry,,48000
@@ -1491,7 +1491,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-01-29,Ohio,Mercer,Commercial Turkey Meat Bird,,9000
 2025-01-30,Florida,Broward,WOAH Non-Poultry,,70
 2025-01-30,Idaho,Jerome,WOAH Non-Poultry,,10
-2025-01-30,Missouri,Mcdonald,Commercial Turkey Meat Bird,,11700
+2025-01-30,Missouri,McDonald,Commercial Turkey Meat Bird,,11700
 2025-01-30,Nebraska,Nance,WOAH Non-Poultry,,70
 2025-01-30,Ohio,Darke,Commercial Table Egg Layer,,150700
 2025-01-30,Ohio,Mercer,Commercial Turkey Meat Bird,,21700
@@ -1503,12 +1503,12 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-01-30,Pennsylvania,Monroe,WOAH Non-Poultry,,30
 2025-01-31,Maryland,Montgomery,WOAH Non-Poultry,,10
 2025-01-31,Missouri,Barry,Commercial Turkey Meat Bird,,34000
-2025-01-31,Missouri,Mcdonald,Commercial Broiler Production,,131400
+2025-01-31,Missouri,McDonald,Commercial Broiler Production,,131400
 2025-01-31,Ohio,Darke,Commercial Turkey Meat Bird,,11700
 2025-01-31,Ohio,Mercer,Commercial Turkey Meat Bird,,22000
 2025-01-31,Ohio,Mercer,Commercial Table Egg Layer,,748800
 2025-01-31,Virginia,Virginia Beach City,WOAH Non-Poultry,,210
-2025-02-02,Iowa,O'brien,Commercial Table Egg Layer,,241600
+2025-02-02,Iowa,O'Brien,Commercial Table Egg Layer,,241600
 2025-02-03,California,San Joaquin,Commercial Turkey Meat Bird,,22200
 2025-02-03,Oregon,Klamath,WOAH Non-Poultry,,10
 2025-02-04,Kansas,Harvey,WOAH Non-Poultry,,50
@@ -1614,7 +1614,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-02-26,Massachusetts,Dukes,WOAH Non-Poultry,,50
 2025-02-26,New York,Westchester,WOAH Non-Poultry,,100
 2025-02-27,Florida,Collier,WOAH Non-Poultry,,30
-2025-02-27,Florida,Miami-dade,WOAH Poultry,,120
+2025-02-27,Florida,Miami-Dade,WOAH Poultry,,120
 2025-02-28,New Mexico,Bernalillo,WOAH Non-Poultry,,50
 2025-02-28,New York,Suffolk,WOAH Non-Poultry,,3
 2025-02-28,North Carolina,Dare,WOAH Non-Poultry,,20
@@ -1667,7 +1667,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-03-21,New York,Dutchess,WOAH Non-Poultry,,40
 2025-03-21,Pennsylvania,Franklin,Commercial Turkey Meat Bird,,13400
 2025-03-24,Michigan,Ingham,WOAH Non-Poultry,,20
-2025-03-25,Florida,Miami-dade,WOAH Non-Poultry,,4
+2025-03-25,Florida,Miami-Dade,WOAH Non-Poultry,,4
 2025-03-26,New York,Queens,Live Bird Market,,1100
 2025-03-27,New York,Queens,Live Bird Market,,270
 2025-03-27,Pennsylvania,Lancaster,WOAH Poultry,,160
@@ -1695,7 +1695,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-05-02,Illinois,Douglas,WOAH Poultry,,4400
 2025-05-02,Indiana,Porter,WOAH Non-Poultry,,400
 2025-05-05,North Dakota,Kidder,WOAH Poultry,,310
-2025-05-08,Florida,Miami-dade,Live Bird Market,,280
+2025-05-08,Florida,Miami-Dade,Live Bird Market,,280
 2025-05-09,Maryland,Anne Arundel,WOAH Non-Poultry,,7
 2025-05-12,New Jersey,Essex,Live Bird Market,,1400
 2025-05-13,South Dakota,Hutchinson,Commercial Turkey Meat Bird,,30900
@@ -1714,7 +1714,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-09-02,South Dakota,Beadle,Commercial Turkey Meat Bird,,52600
 2025-09-03,Georgia,Henry,WOAH Non-Poultry,,50
 2025-09-04,North Dakota,Dickey,Commercial Turkey Meat Bird,,60300
-2025-09-04,South Dakota,Mcpherson,Commercial Turkey Breeder Hens,,26900
+2025-09-04,South Dakota,McPherson,Commercial Turkey Breeder Hens,,26900
 2025-09-09,North Dakota,Dickey,WOAH Non-Poultry,,100
 2025-09-09,South Dakota,Beadle,Commercial Turkey Meat Bird,,42300
 2025-09-10,North Dakota,Lamoure,Commercial Turkey Meat Bird,,41100
@@ -1723,7 +1723,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-09-11,Montana,Liberty,WOAH Poultry,,5800
 2025-09-11,South Dakota,Jerauld,Commercial Turkey Meat Bird,,44500
 2025-09-11,South Dakota,Spink,WOAH Poultry,,750
-2025-09-13,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,88100
+2025-09-13,South Dakota,McPherson,Commercial Turkey Meat Bird,,88100
 2025-09-16,Minnesota,Redwood,Commercial Turkey Meat Bird,,25400
 2025-09-16,South Dakota,Beadle,Commercial Turkey Meat Bird,,53000
 2025-09-19,Michigan,Allegan,WOAH Non-Poultry,,50
@@ -1734,7 +1734,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-09-25,Minnesota,Blue Earth,Commercial Turkey Meat Bird,,12000
 2025-09-25,Wisconsin,Jefferson,Commercial Table Egg Layer,,3078700
 2025-09-26,Minnesota,Le Sueur,Commercial Turkey Meat Bird,,33200
-2025-09-26,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,45700
+2025-09-26,South Dakota,McPherson,Commercial Turkey Meat Bird,,45700
 2025-09-29,Utah,Sanpete,Commercial Turkey Meat Bird,,34800
 2025-09-30,Minnesota,Becker,Commercial Breeder Operation,,20000
 2025-09-30,Minnesota,Otter Tail,Commercial Breeder Operation,,15100
@@ -1809,7 +1809,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-10-31,Michigan,Ottawa,Commercial Turkey Meat Bird,,61900
 2025-11-03,Indiana,Elkhart,Commercial Duck Breeder,,6900
 2025-11-03,North Dakota,Lamoure,Commercial Turkey Meat Bird,,24700
-2025-11-03,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,63800
+2025-11-03,South Dakota,McPherson,Commercial Turkey Meat Bird,,63800
 2025-11-04,Indiana,Elkhart,Commercial Duck Breeder,,3100
 2025-11-04,Michigan,Ottawa,Commercial Turkey Meat Bird,,73600
 2025-11-05,California,Sonoma,WOAH Poultry,,63400
@@ -1846,7 +1846,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-11-12,Michigan,Ottawa,Commercial Turkey Meat Bird,,57400
 2025-11-12,Michigan,Ottawa,Commercial Turkey Meat Bird,,28700
 2025-11-12,Michigan,St. Clair,WOAH Non-Poultry,,80
-2025-11-12,Minnesota,Mcleod,WOAH Non-Poultry,,30
+2025-11-12,Minnesota,McLeod,WOAH Non-Poultry,,30
 2025-11-12,Texas,Harris,WOAH Non-Poultry,,20
 2025-11-13,Indiana,Elkhart,Commercial Duck Meat Bird,,7100
 2025-11-13,Indiana,Lagrange,Commercial Duck Meat Bird,,6900
@@ -1861,7 +1861,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-11-17,Indiana,Lagrange,WOAH Poultry,,19500
 2025-11-17,Indiana,Lagrange,WOAH Poultry,,25600
 2025-11-17,Oklahoma,Grady,WOAH Non-Poultry,,430
-2025-11-17,Oklahoma,Mcclain,WOAH Non-Poultry,,180
+2025-11-17,Oklahoma,McClain,WOAH Non-Poultry,,180
 2025-11-17,Oregon,Washington,WOAH Non-Poultry,,20
 2025-11-17,Washington,Whatcom,WOAH Non-Poultry,,20
 2025-11-18,Indiana,Elkhart,Commercial Duck Breeder,,5000
@@ -1977,7 +1977,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2025-12-29,Arkansas,Drew,Commercial Broiler Breeder,,19400
 2025-12-29,Kansas,Jewell,Commercial Raised for Release Upland Game Bird,,13100
 2025-12-29,Kansas,Wabaunsee,WOAH Non-Poultry,,40
-2025-12-29,Maryland,Queen Anne's,Commercial Broiler Production,,96200
+2025-12-29,Maryland,Queen Anne'S,Commercial Broiler Production,,96200
 2025-12-29,Nebraska,Washington,WOAH Non-Poultry,,20
 2025-12-29,New York,Kings,Live Bird Market,,4
 2025-12-29,Pennsylvania,Lancaster,Commercial Duck Meat Bird,,32800
@@ -2186,7 +2186,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2026-03-31,South Dakota,Edmunds,Commercial Turkey Breeder Hens,,25700
 2026-03-31,South Dakota,Turner,WOAH Non-Poultry,,30
 2026-04-01,Pennsylvania,Bucks,WOAH Poultry,,660
-2026-04-01,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,46400
+2026-04-01,South Dakota,McPherson,Commercial Turkey Meat Bird,,46400
 2026-04-03,Indiana,Elkhart,Commercial Duck Breeder,,4800
 2026-04-03,Indiana,Elkhart,Commercial Table Egg Pullets,,91200
 2026-04-03,Indiana,Lagrange,Commercial Duck Meat Bird,,15300
@@ -2247,7 +2247,7 @@ confirmation_date,state,county,flock_type,species,flock_size
 2026-09-03,Idaho,Gem,WOAH Non-Poultry,,30
 2026-09-04,North Dakota,Lamoure,Commercial Turkey Meat Bird,,41600
 2026-09-04,South Dakota,Edmunds,Commercial Breeder Operation,,30200
-2026-09-09,South Dakota,Mcpherson,Commercial Turkey Meat Bird,,61300
+2026-09-09,South Dakota,McPherson,Commercial Turkey Meat Bird,,61300
 2026-09-09,South Dakota,Turner,Commercial Turkey Meat Bird,,43800
 2026-09-10,Minnesota,Becker,Commercial Turkey Meat Bird,,44400
 2026-09-10,Minnesota,Otter Tail,Commercial Breeder Operation,,18000
@@ -2315,8 +2315,8 @@ confirmation_date,state,county,flock_type,species,flock_size
 2026-11-18,California,Fresno,Commercial Broiler Breeder,,88900
 2026-11-18,California,San Francisco,Live Bird Market,,0
 2026-11-18,Florida,Okeechobee,Commercial Table Egg Layer,,1825500
-2026-11-19,Oregon,Marion,WOAH Non-Poultry,,40
-2026-11-20,Oregon,Clatsop,WOAH Non-Poultry,,40
+2026-11-19,Oregon,Marion,WOAH Non-Poultry,,20
+2026-11-20,Oregon,Clatsop,WOAH Non-Poultry,,30
 2026-11-20,Texas,Collin,WOAH Non-Poultry,,50
 2026-11-20,Washington,Pierce,WOAH Non-Poultry,,10
 2026-11-23,Delaware,Sussex,Commercial Broiler Production,,269900
@@ -2325,3 +2325,24 @@ confirmation_date,state,county,flock_type,species,flock_size
 2026-11-24,California,Los Angeles,Live Bird Market,,60
 2026-11-25,Florida,Duval,WOAH Non-Poultry,,490
 2026-11-25,Florida,Nassau,WOAH Non-Poultry,,20
+2026-11-25,Wisconsin,Polk,Commercial Turkey Meat Bird,,19200
+2026-11-30,Washington,Mason,WOAH Non-Poultry,,30
+2026-11-30,Washington,Pierce,WOAH Non-Poultry,,10
+2026-12-02,Montana,Pondera,WOAH Poultry,,77000
+2026-12-03,California,Los Angeles,WOAH Poultry,,80
+2026-12-03,Florida,Martin,WOAH Non-Poultry,,50
+2026-12-03,Oregon,Lane,WOAH Non-Poultry,,170
+2026-12-08,Louisiana,Calcasieu,WOAH Non-Poultry,,30
+2026-12-08,South Dakota,Edmunds,Commercial Turkey Meat Bird,,36900
+2026-12-08,South Dakota,McPherson,Commercial Turkey Meat Bird,,46400
+2026-12-10,Kansas,Wilson,WOAH Non-Poultry,,30
+2026-12-11,North Dakota,McIntosh,WOAH Non-Poultry,,50
+2026-12-11,North Dakota,Richland,WOAH Non-Poultry,,30
+2026-12-11,Pennsylvania,Lebanon,WOAH Poultry,,39500
+2026-12-14,California,Los Angeles,Live Bird Market,,140
+2026-12-14,California,Los Angeles,Live Bird Market,,120
+2026-12-14,Kansas,Woodson,WOAH Non-Poultry,,120
+2026-12-15,South Dakota,Clark,Commercial Turkey Meat Bird,,44400
+2026-12-15,South Dakota,Edmunds,Commercial Turkey Meat Bird,,31200
+2026-12-15,South Dakota,Faulk,Commercial Turkey Meat Bird,,56200
+2026-12-15,South Dakota,McPherson,Commercial Turkey Meat Bird,,41800

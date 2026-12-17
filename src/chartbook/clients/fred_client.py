@@ -11,6 +11,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from .. import fetch_errors
+
 FRED_BASE = "https://api.stlouisfed.org/fred/series/observations"
 FRED_KEY = os.environ.get("FRED_API_KEY", "")
 
@@ -56,6 +58,7 @@ def fetch_series(series_id, start_date=None, end_date=None):
     """
     if not FRED_KEY:
         print("  WARNING: FRED_API_KEY not set, skipping FRED fetch")
+        fetch_errors.record("FRED_API_KEY not set")
         return []
 
     params = {"series_id": series_id}
@@ -72,4 +75,5 @@ def fetch_series(series_id, start_date=None, end_date=None):
         return observations
     except (HTTPError, URLError, Exception) as e:
         print(f"WARN: {e}")
+        fetch_errors.record(f"FRED {series_id}: {e}")
         return []

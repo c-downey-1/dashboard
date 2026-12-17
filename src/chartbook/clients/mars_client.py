@@ -9,6 +9,8 @@ from datetime import date, timedelta
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
+from .. import fetch_errors
+
 MARS_BASE = "https://marsapi.ams.usda.gov/services/v1.2/reports"
 MARS_KEY = os.environ.get("MARS_API_KEY", "")
 
@@ -33,6 +35,7 @@ def fetch_report(slug_id, start, end):
     """
     if not MARS_KEY:
         print("  WARNING: MARS_API_KEY not set, skipping MARS fetch")
+        fetch_errors.record("MARS_API_KEY not set")
         return []
 
     all_sections = []
@@ -50,6 +53,7 @@ def fetch_report(slug_id, start, end):
             data = mars_get(url)
         except (HTTPError, URLError, Exception) as e:
             print(f"WARN: {e}")
+            fetch_errors.record(f"MARS report {slug_id}: {e}")
             cur = chunk_end + timedelta(days=1)
             continue
 

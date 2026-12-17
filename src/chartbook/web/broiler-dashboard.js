@@ -384,6 +384,8 @@ async function bootBroilerDashboard() {
   const D = await response.json();
   const B = D.broiler;
   document.title = `Broiler Industry Dashboard — ${D.updated}`;
+  const updatedStamp = document.getElementById('updatedStamp');
+  if (updatedStamp) updatedStamp.textContent = D.updated;
   setAllLatest(B);
 
   const H = B.hatchability;
